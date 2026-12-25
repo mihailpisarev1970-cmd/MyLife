@@ -1,0 +1,291 @@
+{
+  "title": "Games",
+  "add": "Add account",
+  "empty": "No accounts yet. Add a Steam profile, a Dota 2 account, a WoW character or your Xbox account.",
+  "synced": "Updated",
+  "syncNow": "Update",
+  "syncAll": "Refresh all",
+  "minutes": "min",
+  "confirmDelete": "Delete {{name}}? Saved matches and achievements will be deleted too.",
+  "dota": {
+    "steamId": "Steam ID or profile link",
+    "steamIdHint": "A number from OpenDota/Dotabuff or a steamcommunity.com/profiles/… link. “Expose Public Match Data” must be enabled in Dota.",
+    "leaderboard": "on the leaderboard",
+    "last30": "Wins – losses, 30 days",
+    "winrate": "Win rate, 30 days",
+    "recentMatches": "Recent matches",
+    "noMatches": "No matches — match data may be hidden in Dota settings",
+    "win": "Win",
+    "loss": "Loss",
+    "medals": {
+      "0": "Unranked",
+      "1": "Herald",
+      "2": "Guardian",
+      "3": "Crusader",
+      "4": "Archon",
+      "5": "Legend",
+      "6": "Ancient",
+      "7": "Divine",
+      "8": "Immortal"
+    },
+    "totals": {
+      "matches": "Matches",
+      "winrate": "Win rate",
+      "hours": "Hours played",
+      "heroes": "Heroes played",
+      "since": "Playing since {{date}}"
+    },
+    "modesTitle": "Game modes",
+    "modes": {
+      "ranked": "Ranked",
+      "unranked": "Unranked",
+      "turbo": "Turbo",
+      "other": "Other"
+    },
+    "recordsTitle": "Personal records",
+    "records": {
+      "kills": "Kills",
+      "assists": "Assists",
+      "goldPerMin": "Gold per minute",
+      "heroDamage": "Hero damage",
+      "lastHits": "Last hits",
+      "durationSec": "Longest match"
+    },
+    "hidden": {
+      "title": "Match history is hidden",
+      "text": "OpenDota can’t see your matches. In Dota 2 open Settings → Options → Social, enable “Expose Public Match Data” and press refresh here. Downloading the history takes from a few minutes to a few hours."
+    },
+    "empty": "No Dota 2 accounts yet. Add one — only a Steam ID is needed.",
+    "lastMatch": "last match",
+    "recordLabel": "Record",
+    "views": {
+      "overview": "Overview",
+      "heroes": "Heroes",
+      "matches": "Matches"
+    },
+    "mostPlayed": "Most played heroes",
+    "seeAll": "See all",
+    "wonMatch": "Won match",
+    "lostMatch": "Lost match",
+    "activity": {
+      "title": "Activity",
+      "day": "{{matches}} matches, {{wins}} won",
+      "summary": "{{matches}} matches on {{days}} days over the last year"
+    },
+    "table": {
+      "hero": "Hero",
+      "matches": "Matches",
+      "winrate": "Win %",
+      "lastPlayed": "Played"
+    },
+    "filters": {
+      "anyHero": "Any hero",
+      "mode": "Mode",
+      "anyMode": "Any mode",
+      "all": "All"
+    },
+    "loadFailed": "Could not load the Dota statistics. Reload the page; the saved matches are not lost.",
+    "unknownResult": "No result yet",
+    "pendingResults": "Steam has not told the result of {{count}} matches yet: they are filled in with every sync and are not counted in the win rate."
+  },
+  "wow": {
+    "region": "Region",
+    "realm": "Realm",
+    "character": "Character name",
+    "realmHint": "The realm as the game shows it — “Гордунни”, “Howling Fjord”. If it is not found, the error lists the realms of this version.",
+    "achievementPoints": "Achievement points",
+    "achievements": "Achievements",
+    "recentAchievements": "Recent achievements",
+    "lastLogin": "Last login",
+    "credentialsTitle": "Battle.net keys (for WoW)",
+    "credentialsHint": "Create a client at develop.battle.net → API Access; put the address this card shows once the keys are saved as its Redirect URL. Keys are stored encrypted on the server.",
+    "credentialsSaved": "Keys saved",
+    "characters": "Characters",
+    "bestItemLevel": "Best item level",
+    "empty": "No characters yet. Save the Battle.net keys (Settings → Integrations) and add a character.",
+    "guide": {
+      "1": "Open develop.battle.net, sign in with the Battle.net account and go to API Access → Create Client.",
+      "2": "Any name; put the address shown below in this card as the Redirect URL; tick nothing else and create.",
+      "3": "Copy the Client ID and the Client Secret and paste them here, then add characters on the Games page."
+    },
+    "addTitle": "Add a character",
+    "addHint": "The Battle.net keys are saved. Now add a character: its region, the realm as in the armory address and its name. Every character is added separately.",
+    "addCharacter": "Add a character",
+    "version": "Version of the game",
+    "versions": {
+      "retail": "World of Warcraft (current)",
+      "anniversary": "Classic Anniversary",
+      "era": "Classic Era, Hardcore, Season of Discovery",
+      "progression": "Classic: Cataclysm, Mists of Pandaria",
+      "forever": "WoW Forever"
+    },
+    "classic": "Classic",
+    "level": "Level",
+    "bestMythic": "Best Mythic+ rating",
+    "token": "WoW Token",
+    "compare": "Characters side by side",
+    "notifyOn": "Notifications on: Mythic+ records, boss kills, PvP rating, new mounts, pets and titles",
+    "notifyOff": "Notifications of this character are off",
+    "collections": {
+      "mounts": "Mounts",
+      "pets": "Pets",
+      "toys": "Toys",
+      "heirlooms": "Heirlooms",
+      "titles": "Titles",
+      "quests": "Quests done"
+    },
+    "stats": {
+      "health": "Health",
+      "power": "Power",
+      "strength": "Strength",
+      "agility": "Agility",
+      "intellect": "Intellect",
+      "stamina": "Stamina",
+      "armor": "Armor",
+      "crit": "Critical strike",
+      "haste": "Haste",
+      "mastery": "Mastery",
+      "versatility": "Versatility"
+    },
+    "details": {
+      "open": "Details",
+      "notLoaded": "The details come with the next update — press “Update”.",
+      "overview": "Overview",
+      "gear": "Gear",
+      "talents": "Talents",
+      "raids": "Raids",
+      "collections": "Collections",
+      "reputations": "Reputations",
+      "professions": "Professions",
+      "itemLevelHistory": "Item level over 90 days",
+      "members": "{{count}} members",
+      "rank": "rank {{rank}}",
+      "active": "active",
+      "noTalents": "No talents chosen.",
+      "rating": "rating",
+      "dungeon": "Dungeon",
+      "key": "Key",
+      "time": "Time",
+      "date": "Date",
+      "overTime": "Over the timer",
+      "honorLevel": "Honor level",
+      "honorableKills": "Honorable kills",
+      "bracket": "Bracket",
+      "played": "Played",
+      "won": "Won",
+      "noBrackets": "No rated games this season."
+    },
+    "account": {
+      "title": "Battle.net account",
+      "hint": "Sign in with Battle.net and the dashboard finds the characters of every region and version, WoW Forever included, and puts them on the Games page (from level 10). The sign-in lasts about a day; the characters are refreshed with the keys after that.",
+      "redirect": "Redirect URL for the app at develop.battle.net:",
+      "signIn": "Sign in with Battle.net",
+      "find": "Find characters",
+      "signOut": "Sign out",
+      "until": "Signed in until {{time}}",
+      "expired": "The sign-in has expired — sign in again to find new characters",
+      "found": "Characters found: {{count}}",
+      "none": "No characters on the account.",
+      "connected": "Signed in with Battle.net, the characters are on the Games page",
+      "error": "Could not sign in with Battle.net. Check the Redirect URL of the app at develop.battle.net.",
+      "level": "lvl {{level}}",
+      "statusAdded": "on the page",
+      "statusHidden": "not added",
+      "statusRemoved": "removed from the page",
+      "add": "Add",
+      "added": "The character is on the Games page"
+    },
+    "notOnAccount": "Not on the Battle.net account since {{date}}, no longer refreshed"
+  },
+  "errors": {
+    "notFound": "Account not found. For Dota, check that match data is public; for WoW, check region, realm and name.",
+    "duplicate": "This account is already added",
+    "invalidCredentials": "Battle.net rejected the keys",
+    "generic": "Something went wrong. If you are adding WoW, save the Battle.net keys first.",
+    "realmNotFound": "There is no such realm in this version of the game. Its realms: {{realms}}"
+  },
+  "widget": {
+    "dota30": "30 days: {{wins}}–{{losses}}",
+    "empty": "Add accounts in the Games section",
+    "open": "Open",
+    "steam": "2 weeks: {{hours}} h · total {{total}} h"
+  },
+  "allAccounts": "All accounts",
+  "accountsTitle": "Accounts",
+  "opendota": {
+    "title": "Dota 2 statistics",
+    "hint": "Optional. Without a key OpenDota gives a small shared number of requests a day, and matches may come late. A key from opendota.com/api-keys lifts the limit; every Dota account takes a key of its own.",
+    "label": "API key",
+    "saved": "Key saved (encrypted on the server)",
+    "remove": "Remove the key",
+    "invalid": "OpenDota rejected the key",
+    "noAccounts": "Add a Dota 2 account on the Games page first.",
+    "guide": {
+      "1": "Open opendota.com and sign in with the Steam account.",
+      "2": "Open opendota.com/api-keys and create a key: the page tells what it costs.",
+      "3": "Paste the key next to the Dota account it is for; the account is refreshed with it at once."
+    }
+  },
+  "steam": {
+    "empty": "No Steam accounts yet. Save the Steam key (Settings → Integrations) and add a profile.",
+    "level": "Level {{level}}",
+    "hours": "Hours",
+    "hours2Weeks": "In 2 weeks",
+    "hoursUnit": "h",
+    "played": "Games played",
+    "ofLibrary": "of {{count}} in the library",
+    "achievements": "Achievements",
+    "game": "Game",
+    "lastPlayed": "Last played",
+    "gamesHidden": "Steam does not tell the library of this profile: open Steam → Profile → Edit Profile → Privacy Settings and make “Game details” public.",
+    "profile": "Steam profile",
+    "profileHint": "A link to the profile, its Steam ID64 or the custom name from steamcommunity.com/id/…",
+    "keyTitle": "Steam Web API key",
+    "keyHint": "The key from steamcommunity.com/dev/apikey (any domain name will do). One key reads all your Steam accounts: the library with hours and achievements and the Dota 2 match history.",
+    "keyLabel": "Web API key",
+    "keySaved": "Key saved (encrypted on the server)",
+    "keyRemove": "Remove the key",
+    "keyInvalid": "Steam rejected the key",
+    "guide": {
+      "1": "Steam gives keys only to accounts that are not limited — ones that have spent about 5 USD in the store; free games do not count.",
+      "2": "Open steamcommunity.com/dev/apikey, type any domain name (for example localhost), agree and copy the key.",
+      "3": "Paste it here, then add your profiles on the Games page — one key reads all of them.",
+      "4": "For data to come: in the Steam profile make “Game details” public, in Dota 2 turn on “Expose Public Match Data”."
+    }
+  },
+  "life": {
+    "dotaDay": "Dota 2: {{matches}} matches, {{wins}} won",
+    "dotaMatches": "Dota 2 matches",
+    "dotaWins": "{{wins}} won ({{rate}}%)"
+  },
+  "usage": {
+    "minutes": "min played"
+  },
+  "links": {
+    "dotaMatches": "Dota 2 matches",
+    "dotaLateMatches": "Dota 2 matches late at night",
+    "dotaWins": "Dota 2 matches won",
+    "steam": "In Steam",
+    "steamGame": "A Steam game"
+  },
+  "xbox": {
+    "keyTitle": "The OpenXBL key",
+    "keySaved": "The key is saved: the Xbox account is read with it",
+    "keyRemove": "Remove the key",
+    "keyHint": "OpenXBL reads Xbox Live for you: sign in at xbl.io with your Xbox account and paste its API key here.",
+    "keyLabel": "OpenXBL API key",
+    "keyInvalid": "OpenXBL did not accept the key",
+    "addHint": "The account of the OpenXBL key is added as it is: nothing to type.",
+    "games": "Games",
+    "achievements": "Achievements",
+    "game": "Game",
+    "lastPlayed": "Last played",
+    "empty": "No Xbox account yet.",
+    "guide": {
+      "1": "Open xbl.io and sign in with the Microsoft account of your Xbox profile.",
+      "2": "In your profile there, copy the API key (the free plan is enough: about 150 requests an hour, a sync takes two).",
+      "3": "Paste it here and save, then add the account on the Games page → Xbox."
+    },
+    "noGames": "Xbox gave no games. Check Xbox privacy: account.xbox.com → Privacy → \"Others can see your game and app history\" — Everyone; then sync again. What each way of asking answered:"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "title": "Finance",
+  "importMenu": {
+    "title": "Import",
+    "bank": "Connect the bank"
+  },
+  "wallet": "Wallet",
+  "balance": "Balance",
+  "amount": "Amount",
+  "currency": "Currency",
+  "category": "Category",
+  "date": "Date",
+  "note": "Comment",
+  "noData": "No transactions in this period",
+  "kind": {
+    "income": "Income",
+    "expense": "Expense"
+  },
+  "scope": {
+    "all": "All",
+    "personal": "Personal"
+  },
+  "tabs": {
+    "overview": "Overview",
+    "transactions": "Transactions",
+    "recurring": "Subscriptions and payments",
+    "wishlist": "Wishlist"
+  },
+  "transaction": {
+    "add": "Add transaction",
+    "edit": "Edit transaction",
+    "empty": "No transactions this month",
+    "confirmDelete": "Delete the transaction?"
+  },
+  "recurring": {
+    "add": "Add payment",
+    "edit": "Edit payment",
+    "name": "Name",
+    "namePlaceholder": "Hetzner, domain, ChatGPT…",
+    "dayOfMonth": "Charge day",
+    "dayHint": "31 = last day of the month",
+    "active": "Active",
+    "everyMonth": "on day {{day}} monthly",
+    "hint": "On its day a payment becomes an expense by itself and a notification comes. A yearly one — once a year in its month; nothing is charged before a free trial ends.",
+    "empty": "No recurring payments",
+    "confirmDelete": "Delete payment “{{name}}”? Transactions it created will stay.",
+    "period": "How often",
+    "monthly": "Every month",
+    "yearly": "Once a year",
+    "monthOfYear": "Month",
+    "trialEndsOn": "Free trial until",
+    "trialHint": "A reminder 3 days before",
+    "everyYear": "yearly, {{date}}",
+    "trialUntil": "trial until {{date}}",
+    "priceWas": "Was {{amount}} until {{date}}",
+    "perMonth": "Subscriptions a month:",
+    "perYear": "a year:",
+    "suggestions": "Looks like subscriptions",
+    "suggestionsHint": "Charged once a month at about the same price — add them to keep track",
+    "seen": "{{count}} months",
+    "notSubscription": "Not a subscription",
+    "usage": {
+      "title": "Is it used?",
+      "hint": "What you pay for against how much you used it in the last {{days}} days — music plays, time in the program, play time. Payments no section knows are not listed.",
+      "unused": "not used once"
+    }
+  },
+  "widget": {
+    "title": "Finance",
+    "open": "Open"
+  },
+  "costSources": {
+    "add": "Connect a service",
+    "connect": "Connect",
+    "provider": "Service",
+    "token": "API token",
+    "tokenHint": "Stored encrypted on the server",
+    "hint": "Costs of connected services are updated daily: one transaction per service per month. If the service is already in recurring payments, remove it there to avoid counting twice.",
+    "empty": "No services connected",
+    "synced": "updated",
+    "syncNow": "Update now",
+    "confirmDelete": "Disconnect {{name}}? Imported transactions will stay.",
+    "invalidToken": "The service rejected the token",
+    "error": "Sync failed. Please try later.",
+    "autoTooltip": "Imported automatically and updated daily",
+    "providers": {
+      "hetzner": {
+        "title": "Hetzner Cloud",
+        "hint": "Monthly cost of current servers (with backups), IPv4 and volumes by Hetzner pricing, VAT included. Token: Hetzner Console → project → Security → API tokens, Read access is enough. Connect each Hetzner project separately."
+      },
+      "deepseek": {
+        "title": "DeepSeek",
+        "hint": "DeepSeek has no spending history in the API, so spending is derived from balance decreases between daily checks; top-ups are not counted. Key: platform.deepseek.com → API keys."
+      }
+    },
+    "title": "Cost import",
+    "inSettings": "Cost import from services (Hetzner, DeepSeek…) — in Settings → Integrations",
+    "guide": {
+      "hetzner": {
+        "1": "Open console.hetzner.cloud and choose the project whose costs you want.",
+        "2": "Security → API tokens → Generate API token, permission “Read”.",
+        "3": "Press “Connect a service” here, choose Hetzner Cloud and paste the token."
+      },
+      "deepseek": {
+        "1": "Open platform.deepseek.com and sign in.",
+        "2": "API keys → Create new API key; copy it — it is shown once.",
+        "3": "Press “Connect a service” here, choose DeepSeek and paste the key: spending is counted from the changes of the balance."
+      }
+    },
+    "categories": {
+      "hosting": "Hosting",
+      "aiApi": "AI API"
+    }
+  },
+  "kpi": {
+    "income": "Income",
+    "expense": "Expenses",
+    "left": "Left",
+    "vs": "vs last month",
+    "noPrevious": "No data for last month",
+    "savingsRate": "{{rate}} of income saved"
+  },
+  "cashFlow": {
+    "title": "Cash flow",
+    "subtitle": "Income and expenses over half a year — click a month to open it"
+  },
+  "upcoming": {
+    "title": "Upcoming payments",
+    "subtitle": "Recurring payments not charged yet this month",
+    "none": "Everything for this month is already charged",
+    "total": "Still to pay",
+    "noPayments": "No recurring payments yet — add them in the “Recurring payments” tab"
+  },
+  "categories": {
+    "title": "Spending by category",
+    "subtitle": "Click a category to see its transactions",
+    "other": "Other",
+    "count": "Transactions: {{count}}",
+    "empty": "No expenses this month"
+  },
+  "recent": {
+    "title": "Recent transactions",
+    "all": "All transactions"
+  },
+  "list": {
+    "search": "Search by name or category",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "notFound": "Nothing found",
+    "clearFilters": "Reset filters",
+    "actions": "Actions",
+    "recurring": "Recurring payment",
+    "receipt": "Recorded from a receipt",
+    "openReceipt": "The receipt"
+  },
+  "main": {
+    "all": "Everything in {{currency}}",
+    "label": "Main currency: {{currency}}",
+    "auto": "Automatically — the one used most",
+    "rates": "Other currencies are converted at the European Central Bank rate of each transaction’s day.",
+    "approximate": "{{currencies}}: at today’s rate (the ECB does not publish it).",
+    "missing": "{{currencies}}: no rate, left out of the totals."
+  },
+  "budgets": {
+    "title": "Budgets",
+    "subtitle": "Monthly limits in the main currency: a warning at 80%, and when one is spent",
+    "empty": "No budgets yet: set a monthly limit for a category or for all expenses.",
+    "category": "Category",
+    "limit": "Limit a month",
+    "total": "All expenses",
+    "add": "Category",
+    "addTotal": "All expenses"
+  },
+  "life": {
+    "spent": "Spent {{amount}} {{currency}} · mostly on {{top}}",
+    "earned": "Earned {{amount}} {{currency}}",
+    "spentTotal": "Spent",
+    "topCategory": "mostly on {{category}}",
+    "earnedTotal": "Earned",
+    "savedTotal": "Left over (income − expenses)"
+  },
+  "wishlist": {
+    "add": "New wish",
+    "edit": "Edit the wish",
+    "hint": "Paste a link to a product in a shop: its price is read from the page every morning, and you get a message when it changes. Or just a name — without a link nothing is watched.",
+    "url": "Link to the product",
+    "urlHint": "Optional. The page of the product itself, not a search or a category",
+    "name": "Name",
+    "nameHint": "Empty — the name from the page (needed without a link)",
+    "price": "Price",
+    "priceHint": "Only when the page does not tell it: the shop’s own price replaces it",
+    "note": "Note",
+    "empty": "Nothing here yet: what would you like to buy?",
+    "adding": "Reading the page…",
+    "noPrice": "No price yet",
+    "was": "was {{amount}}",
+    "range": "lowest {{lowest}} · highest {{highest}}",
+    "lowestNow": "The lowest price so far",
+    "checked": "checked {{date}}",
+    "unreadable": "The shop’s page does not tell the price ({{error}}), so it is not watched: keep it up to date by hand with “Edit”.",
+    "history": "Price history",
+    "noHistory": "The chart appears after the second day.",
+    "check": "Check now",
+    "bought": "Bought",
+    "markBought": "Bought it",
+    "unmarkBought": "Want it again",
+    "confirmDelete": "Delete \"{{name}}\" from the wishlist?",
+    "widgetTitle": "Wishlist",
+    "widgetEmpty": "Add a product to watch its price.",
+    "recipient": "A gift for",
+    "recipientHint": "The name as in Birthdays: the wish shows there as a gift idea.",
+    "budgetLeft": "{{left}} left in this month's budget — {{after}} after buying",
+    "budgetOver": "{{left}} left in this month's budget — buying goes {{after}} over it",
+    "giftFor": "A gift for {{name}}",
+    "recordPurchase": "Record “{{name}}” as an expense of today, {{price}}?\n\nOK — mark as bought and add the expense. Cancel — only mark as bought.",
+    "nameOrLink": "A link or a name",
+    "noLink": "No link",
+    "noteHint": "Links in it can be clicked",
+    "export": "To Excel",
+    "exportHint": "What is not bought yet — the name, the price, the link and the notes — to send to those who ask what to give",
+    "siteNotFound": "The link’s site is not found ({{error}}): check the link with “Edit”, or clear it — a wish does not need one."
+  },
+  "report": {
+    "title": "The month by the AI",
+    "subtitle": "Where the money went, what changed and where to save",
+    "written": "Written {{date}}",
+    "write": "Review the month",
+    "rewrite": "Write again",
+    "nothing": "No transactions this month.",
+    "error": "The AI could not write it: check the AI connection in Settings, or whether finance is hidden from it."
+  },
+  "automations": {
+    "expense": "An expense is recorded",
+    "min": "From the amount (main currency)",
+    "category": "Only the category",
+    "budget": "A budget is running out",
+    "level": "When",
+    "levels": {
+      "any": "80% or spent",
+      "warned": "80% spent",
+      "exceeded": "Spent"
+    },
+    "wishPrice": "A price in the wishlist changed",
+    "direction": "Which way",
+    "directions": {
+      "any": "Any change",
+      "down": "Cheaper",
+      "up": "More expensive"
+    }
+  },
+  "links": {
+    "income": "Income",
+    "expense": "Expenses",
+    "spent": "Money spent",
+    "spentOn": "Spent on a category"
+  },
+  "bank": {
+    "title": "Bank (open banking)",
+    "hint": "Transactions come from your bank by themselves every few hours: PKO BP and other European banks, through Enable Banking. The dashboard never sees your bank login.",
+    "notSet": "Not set up yet: the owner of the dashboard adds the application of Enable Banking below.",
+    "expired": "The consent has ended — confirm it again",
+    "validUntil": "consent until {{date}}",
+    "synced": "imported",
+    "renew": "Confirm again",
+    "syncNow": "Import now",
+    "choose": "Choose the accounts to import: transfers between them are not counted as spending.",
+    "account": "Account",
+    "noAccounts": "The bank gave no accounts.",
+    "country": "Country",
+    "bank": "Bank",
+    "connect": "Connect",
+    "consent": "You sign in on the bank’s own page and allow reading the accounts (PSD2: up to 180 days, then you confirm it again — a reminder comes a week before).",
+    "appId": "Application ID",
+    "privateKey": "Private key (.pem)",
+    "redirect": "Allowed redirect URL of the application:",
+    "guide": {
+      "1": "Sign up at enablebanking.com and open Control panel → Applications → Add a new application.",
+      "2": "Environment “Production”, the redirect URL shown here; generate the key in the browser and save the .pem file.",
+      "3": "Activate the application by linking your own accounts (restricted mode for your own accounts).",
+      "4": "Paste the Application ID and the contents of the .pem file below and save: the server checks them with Enable Banking."
+    },
+    "callbackError": "The bank was not connected. Please try again.",
+    "connected": "The bank is connected: choose the accounts to import.",
+    "renewed": "The consent is confirmed again.",
+    "syncResult": "Imported: {{added}} new, {{matched}} matched with the ones you had.",
+    "confirmDelete": "Disconnect {{bank}}? The transactions already imported stay.",
+    "onAccount": "On the account",
+    "balanceAt": "as of {{date}}",
+    "resort": "Sort the uncategorized",
+    "resortHint": "The bank’s transactions without a category: by the shop’s other ones and the AI. Correct one by hand — the rest of its shop follows.",
+    "resortResult": "Sorted: {{sorted}}, still without a category: {{left}}.",
+    "refused": "Not done — {{message}}",
+    "unreachable": "The bank did not answer. Please try later.",
+    "failed": "Something went wrong. Please try later."
+  },
+  "statement": {
+    "import": "Import a PKO statement",
+    "importing": "Importing…",
+    "hint": "iPKO → History → Download (CSV or XML): the operations become transactions; a file imported again adds nothing.",
+    "notPko": "This is not a history exported from iPKO (CSV or XML).",
+    "free": "Free, without Enable Banking: export the history in iPKO (History → Download, CSV or XML) and import it here — as often as you like, nothing is doubled."
+  },
+  "leaks": {
+    "title": "Subscription check",
+    "perYear": "Leaks found: about {{amount}} a year",
+    "perYearHint": "What it costs a year",
+    "onlyDates": "No leaks — only dates to act by",
+    "none": "No leaks: prices steady, no double charges, everything recorded",
+    "rising": "The price went up: {{previous}} → {{amount}} since {{date}}",
+    "double": "Charged twice in {{month}}: {{amount}} — worth asking back",
+    "unused": "Paid {{amount}} and not used this month",
+    "hidden": "{{amount}} every month, not recorded as a subscription",
+    "renewal": {
+      "renewal": "Renews on {{date}}: {{amount}} — cancel before if not needed",
+      "cancel-by": "Last day to give notice: {{date}}",
+      "price-lock": "The fixed price ends on {{date}}"
+    }
+  },
+  "keyDates": {
+    "title": "Key dates",
+    "hint": "Notice deadlines, ends of terms and fixed prices, trials and yearly charges a year ahead; a reminder comes before each",
+    "kind": {
+      "cancel-by": "last day to give notice",
+      "term-end": "the contract ends",
+      "price-lock": "the fixed price ends",
+      "trial": "the free trial ends",
+      "renewal": "yearly charge"
+    }
+  },
+  "contract": {
+    "has": "There is a contract (rent, internet, insurance…)",
+    "months": "Term",
+    "monthsValue": "{{count}} months",
+    "startedOn": "Started on",
+    "startedHint": "Empty — the first charge seen",
+    "noticeDays": "Notice, days",
+    "noticeHint": "How many days before the end",
+    "priceLockedUntil": "Price fixed until",
+    "autoRenews": "Renews by itself unless notice is given",
+    "line": "Contract until {{end}} · give notice by {{cancel}}",
+    "tooLate": "too late for this term",
+    "guessed": "start taken from the first charge, {{date}}"
+  },
+  "letter": {
+    "open": "A letter: cancel or ask for a better price",
+    "title": "A letter about {{name}}",
+    "kind": "What for",
+    "kinds": {
+      "cancel": "End the contract",
+      "renegotiate": "Ask for a better price"
+    },
+    "language": "Language",
+    "languages": {
+      "en": "English",
+      "pl": "Polish"
+    },
+    "details": "Your name, customer or contract number",
+    "detailsHint": "Whatever the letter should carry; the rest is left as [placeholders]",
+    "write": "Write",
+    "again": "Write again",
+    "copy": "Copy",
+    "close": "Close",
+    "subject": "Subject",
+    "body": "Letter",
+    "template": "A plain template: connect an AI in Settings for a letter written for the case",
+    "failed": "The letter was not written. Try again."
+  },
+  "worth": {
+    "title": "Net worth and runway",
+    "subtitle": "The bank accounts count by themselves, the rest is typed in",
+    "total": "Net worth",
+    "over30": "over 30 days",
+    "runway": "Runway",
+    "months": "{{count}} mo.",
+    "runwayHint": "{{liquid}} at hand at {{burn}} a month (the average of {{months}} mo.)",
+    "runwayHint30": "{{liquid}} at hand at {{burn}} a month (the last 30 days)",
+    "noBurn": "No expenses yet to count it from",
+    "history": "Net worth day by day",
+    "missing": "No rate for {{currencies}}: left out of the totals",
+    "empty": "Connect a bank or add what you own: cash, a deposit, investments, a loan — to see your net worth and for how many months the money would last.",
+    "edit": "Assets and debts"
+  },
+  "assets": {
+    "title": "Assets and debts",
+    "hint": "Everything besides the connected bank accounts: update the values now and then.",
+    "addTitle": "Add",
+    "editTitle": "Edit",
+    "name": "Name",
+    "namePlaceholder": "Revolut, cash, mortgage…",
+    "kind": "Kind",
+    "liquid": "Money at hand (counts for the runway)",
+    "kinds": {
+      "cash": "Cash",
+      "account": "Account",
+      "deposit": "Deposit",
+      "investment": "Investments",
+      "property": "Property",
+      "debt": "Debt"
+    }
+  },
+  "categoryModel": {
+    "title": "Your own category model",
+    "trusted": "Sorts new counterparties of an import on its own: right {{sure}}% of the time it is sure, on {{examples}} of your transactions.",
+    "learning": "Learning from your {{examples}} sorted transactions: right {{accuracy}}% on new counterparties; the AI sorts them until it is right 90% of the time it is sure.",
+    "empty": "It learns from the transactions you sort: a few dozen of each kind and it starts helping.",
+    "suggested": "Suggested by your category model ({{probability}}%)"
+  }
+}

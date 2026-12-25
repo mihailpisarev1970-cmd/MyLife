@@ -1,0 +1,87 @@
+{
+  "title": "Weather",
+  "searchCity": "Find a city",
+  "myLocation": "My location",
+  "locateFailed": "Could not detect your location: allow it in the browser or find your city in the search.",
+  "noLocation": "Allow the location request or find your city above — the forecast, the clothing advice and the morning digest will be for it.",
+  "error": "Could not load the forecast, try again later.",
+  "feelsLike": "feels like {{value}}°",
+  "range": "{{min}}° … {{max}}°",
+  "whatToWear": "What to wear",
+  "precipitation": "Precipitation",
+  "wind": "Wind",
+  "uv": "UV index",
+  "sun": "Sunrise and sunset",
+  "hourly": "By the hour",
+  "week": "The week ahead",
+  "today": "Today",
+  "mm": "mm",
+  "kmh": "km/h",
+  "widget": {
+    "noLocation": "Choose your city to see the weather and what to wear.",
+    "open": "Open"
+  },
+  "condition": {
+    "clear": "Clear",
+    "partly-cloudy": "Partly cloudy",
+    "cloudy": "Cloudy",
+    "fog": "Fog",
+    "drizzle": "Drizzle",
+    "rain": "Rain",
+    "freezing-rain": "Freezing rain",
+    "showers": "Showers",
+    "snow": "Snow",
+    "snow-showers": "Snow showers",
+    "thunderstorm": "Thunderstorm"
+  },
+  "outfit": {
+    "heavy-winter": "Severe frost: the warmest down coat, thermal underwear and winter boots",
+    "winter": "A winter coat or down jacket, a warm sweater and winter boots",
+    "warm": "A warm coat or insulated jacket over a sweater",
+    "jacket": "A jacket over a sweater or hoodie",
+    "light-jacket": "A light jacket, windbreaker or denim jacket",
+    "long-sleeve": "Long sleeves: a shirt, sweatshirt or light cardigan",
+    "summer": "A T-shirt with light trousers or jeans",
+    "hot": "Shorts, a T-shirt and light breathable clothes"
+  },
+  "outfitShort": {
+    "heavy-winter": "Warmest down jacket",
+    "winter": "Winter jacket",
+    "warm": "Warm coat",
+    "jacket": "Jacket and sweater",
+    "light-jacket": "Light jacket",
+    "long-sleeve": "Long sleeve",
+    "summer": "T-shirt",
+    "hot": "Shorts and T-shirt"
+  },
+  "extra": {
+    "layers": "Dress in layers — it gets much warmer during the day",
+    "umbrella": "Umbrella",
+    "raincoat": "Raincoat — too windy for an umbrella",
+    "waterproof-shoes": "Waterproof shoes",
+    "windproof": "Something windproof",
+    "hat": "Warm hat",
+    "gloves": "Gloves",
+    "scarf": "Scarf",
+    "sunglasses": "Sunglasses",
+    "sunscreen": "Sunscreen",
+    "cap": "A cap or sun hat"
+  },
+  "thermal": {
+    "label": "How I take the cold",
+    "-2": "I freeze a lot — dress me warmer",
+    "-1": "I get cold easily",
+    "0": "Like most people",
+    "1": "I am usually warm",
+    "2": "I am always hot — dress me lighter"
+  },
+  "links": {
+    "temperature": "Temperature",
+    "rain": "Rain, mm",
+    "sun": "Sunshine"
+  },
+  "life": {
+    "range": "{{min}}…{{max}}°C · rain {{rain}} mm",
+    "mean": "{{temp}}°C on average · rain {{rain}} mm"
+  }
+}

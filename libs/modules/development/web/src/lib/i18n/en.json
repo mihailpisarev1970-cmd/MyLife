@@ -1,0 +1,247 @@
+{
+  "title": "Development",
+  "tabs": {
+    "github": "GitHub",
+    "wakatime": "WakaTime",
+    "summary": "Summary",
+    "gitlab": "GitLab",
+    "bitbucket": "Bitbucket",
+    "repositories": "Repositories"
+  },
+  "errors": {
+    "notFound": "Repository not found — or its service is not connected",
+    "duplicate": "This repository is already tracked",
+    "invalidToken": "GitHub rejected the token",
+    "generic": "Something went wrong. Please try again.",
+    "npmName": "This does not look like an npm package name",
+    "tokenRejected": "{{service}} rejected the token"
+  },
+  "oss": {
+    "syncNow": "Update",
+    "totalStars": "Total stars",
+    "stars": "Stars",
+    "forks": "Forks",
+    "issues": "Issues",
+    "pulls": "PRs",
+    "npmWeekly": "npm per week",
+    "perWeek": "this week",
+    "starsHistory": "Stars over 30 days",
+    "historyCollecting": "Collecting history: the chart appears from the second day.",
+    "lastPush": "Last push",
+    "syncError": "Sync error",
+    "repo": "Repository (a link or owner/name)",
+    "npmPackage": "npm package (optional)",
+    "confirmDelete": "Stop tracking {{name}}? Its history will be deleted.",
+    "add": "Add a repository",
+    "addTitle": "Add a repository",
+    "addHint": "Your public repositories and those of your organizations appear by themselves. Add any other one here.",
+    "editNpm": "npm package",
+    "npmHint": "Found by itself when the package on npm points to this repository; set it here if it was not",
+    "npmPackageShort": "npm package",
+    "repos": "Repositories",
+    "ofTotal": "of {{count}}",
+    "week": "7 days",
+    "language": "Language",
+    "repository": "Repository",
+    "search": "Search by name or description",
+    "source": "Source",
+    "all": "All",
+    "show": "Show",
+    "relations": {
+      "owner": "Mine",
+      "organization": "Organizations",
+      "manual": "Added by hand"
+    },
+    "kinds": {
+      "forks": "Forks",
+      "archived": "Archived",
+      "hidden": "Hidden"
+    },
+    "badges": {
+      "fork": "fork",
+      "archived": "archived",
+      "hidden": "hidden",
+      "private": "private"
+    },
+    "release": "Latest release",
+    "notify": "Notify about issues, PRs, releases and star milestones",
+    "notifyOn": "Notifications are on",
+    "hide": "Hide from the list, the totals and the digest",
+    "openRepo": "Open the repository",
+    "remove": "Stop tracking",
+    "nothingFound": "Nothing matches the filters.",
+    "empty": "No repositories yet — press “Update” to read them from the connected services.",
+    "noTokenHint": "Repositories are read with your token: add one in the integrations and your repositories appear by themselves — the private ones too, if the token may read them.",
+    "widget": {
+      "title": "Open Source",
+      "week": "7 days",
+      "empty": "Your public repositories appear here once GitHub, GitLab or Bitbucket is connected",
+      "open": "Open"
+    },
+    "repoHint": "A link to GitHub, GitLab or Bitbucket; a bare owner/name means GitHub",
+    "service": "Service",
+    "noTokenTitle": "Connect GitHub, GitLab or Bitbucket",
+    "noTokenStale": "No GitHub, GitLab or Bitbucket token: the list no longer refreshes.",
+    "visibility": "Visibility",
+    "visibilities": {
+      "public": "Open source",
+      "private": "Private"
+    }
+  },
+  "github": {
+    "token": {
+      "title": "GitHub token",
+      "hint": "A personal access token (classic) with the “read:user”, “repo” and “read:org” permissions: it loads your public repositories (those of your organizations too) and your account with private contributions. Without “repo” private contributions are counted but not split by type; without “read:org” organizations with hidden membership are left out.",
+      "label": "Personal access token",
+      "configured": "Token saved (encrypted on the server)",
+      "remove": "Remove token",
+      "guide": {
+        "1": "GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic).",
+        "2": "Tick the scopes read:user, repo and read:org; the expiration is up to you (the token has to be replaced when it runs out).",
+        "3": "Copy the token — GitHub shows it only once — and paste it here."
+      }
+    }
+  },
+  "account": {
+    "syncNow": "Update",
+    "syncedAt": "Updated",
+    "syncError": "Sync error",
+    "noTokenTitle": "Connect {{service}}",
+    "noTokenHint": "The account is read with your token: add it in the integrations and the statistics load by themselves.",
+    "notLoaded": "Nothing loaded yet — press “Update”.",
+    "since": "on {{service}} since",
+    "currentStreak": "Current streak, days",
+    "longestStreak": "Longest",
+    "today": "Today",
+    "perWeek": "in 7 days",
+    "totalContributions": "Contributions in total",
+    "busiestDay": "Best day",
+    "followers": "Followers",
+    "following": "Following",
+    "repos": "Repositories",
+    "calendar": "Contributions",
+    "year": "Year",
+    "contributions": "Contributions",
+    "contributionsCount": "contributions: {{count}}",
+    "commits": "Commits",
+    "pullRequests": "Pull / merge requests",
+    "reviews": "Reviews",
+    "issues": "Issues",
+    "restricted": "Including {{count}} in private repositories the token cannot see into: give it the “repo” permission to split them into commits, PRs and reviews.",
+    "byMonth": "By month",
+    "languages": "Languages",
+    "languagesHint": "By the amount of code in your own repositories",
+    "topRepos": "Top repositories",
+    "private": "Private",
+    "followersHistory": "Followers over 90 days",
+    "historyCollecting": "Collecting history: the chart appears from the second day.",
+    "calendarHint": {
+      "gitlab": "Built from your GitLab events, the way GitLab draws its own calendar; GitLab keeps events for three years.",
+      "bitbucket": "Bitbucket has no activity calendar: it is built here from your commits and pull requests in the repositories the token can see."
+    }
+  },
+  "heatmap": {
+    "less": "Less",
+    "more": "More"
+  },
+  "digestOptions": {
+    "streak": "Remind about the contribution streak (GitHub, GitLab, Bitbucket)"
+  },
+  "widget": {
+    "streak": "Streak, days",
+    "doneToday": "today: {{count}}",
+    "notYetToday": "nothing today yet",
+    "contributions": "Contributions",
+    "week": "in 7 days",
+    "coding": "Coding today",
+    "empty": "Connect GitHub, GitLab, Bitbucket or WakaTime in the integrations",
+    "open": "Open"
+  },
+  "wakatime": {
+    "period": "Period",
+    "periods": {
+      "7": "7 days",
+      "30": "30 days",
+      "365": "Year"
+    },
+    "syncNow": "Update",
+    "syncedAt": "Updated",
+    "syncError": "Sync error",
+    "notConnectedTitle": "Connect WakaTime",
+    "notConnectedHint": "WakaTime counts the time you spend in the editor. Add a personal OAuth token in the integrations and the dashboard starts copying your days.",
+    "today": "Today",
+    "total": "In the period",
+    "activeDays": "days with coding: {{count}}",
+    "dailyAverage": "Per day",
+    "dailyAverageHint": "on average, on days with coding",
+    "bestDay": "Best day",
+    "allTime": "All time",
+    "since": "since",
+    "chart": "Coding time",
+    "projects": "Projects",
+    "languages": "Languages",
+    "editors": "Editors",
+    "operatingSystems": "Operating systems",
+    "historyHint": "The free WakaTime plan keeps only the latest days, so the dashboard copies each day and the history grows here from the day of the connection.",
+    "empty": "No coding time yet: WakaTime sends it within an hour after you start working in the editor.",
+    "key": {
+      "title": "Coding time",
+      "hint": "A personal OAuth token from wakatime.com/apps (since November 2026 the secret API key works only in editor plugins). It is stored encrypted and used only to read your coding time.",
+      "label": "Personal OAuth token",
+      "connected": "Connected: {{username}}",
+      "disconnect": "Disconnect",
+      "invalid": "WakaTime rejected the token",
+      "guide": {
+        "1": "Install the WakaTime plugin in your editor (wakatime.com/plugins) and sign in: it starts counting the time by itself.",
+        "2": "Open wakatime.com/apps, create an app (no need to publish it) and make a personal token with the read_summaries, read_heartbeats and read_stats scopes.",
+        "3": "Paste the token here. The last week is copied at once, and the history grows from then on."
+      }
+    }
+  },
+  "summary": {
+    "emptyTitle": "Connect GitHub, GitLab or Bitbucket",
+    "emptyHint": "The summary adds up your activity on every connected service: one calendar, one streak.",
+    "calendar": "Contributions on all services",
+    "calendarHint": "A day counts what was done on GitHub, GitLab and Bitbucket together",
+    "byService": "By service"
+  },
+  "gitlab": {
+    "token": {
+      "title": "GitLab token (gitlab.com)",
+      "hint": "A personal access token with the “read_api” and “read_user” scopes: it loads your account with its activity (private projects too) and your public projects with those of your groups.",
+      "guide": {
+        "1": "GitLab → your avatar → Edit profile → Access tokens → Add new token.",
+        "2": "Tick the scopes read_api and read_user; the expiration is up to you (GitLab allows a year at most — the token has to be replaced when it runs out).",
+        "3": "Copy the token — GitLab shows it only once — and paste it here."
+      }
+    }
+  },
+  "bitbucket": {
+    "token": {
+      "title": "Bitbucket: e-mail and API token",
+      "hint": "Bitbucket signs in with the e-mail of your Atlassian account and an API token. It loads your repositories, and your commits and pull requests in them — the activity calendar is built from those.",
+      "email": "Atlassian account e-mail",
+      "label": "API token",
+      "guide": {
+        "1": "Atlassian account → Security → API tokens → Create API token with scopes.",
+        "2": "Choose the app Bitbucket and tick the read scopes: account, workspace, repository and pull request.",
+        "3": "Copy the token — it is shown only once.",
+        "4": "Enter here the e-mail you sign in to Atlassian with and the token."
+      }
+    }
+  },
+  "life": {
+    "day": "{{count}} contributions",
+    "total": "Contributions"
+  },
+  "links": {
+    "coding": "Coding time (WakaTime)",
+    "stars": "Stars of its repositories",
+    "commits": "Commits",
+    "project": "Coding a project",
+    "language": "Coding in a language",
+    "hour": {
+      "coding": "Coding (an hour)"
+    }
+  }
+}

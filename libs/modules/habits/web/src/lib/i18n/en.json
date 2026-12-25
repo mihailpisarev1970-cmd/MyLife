@@ -1,0 +1,81 @@
+{
+  "title": "Habits",
+  "intro": "What you quit or cut down, and what you build — the gym, reading, a walk. A habit you quit counts every day since the start as clean unless you mark it; one you build counts the days you mark as done. Mark here, through the evening question in Telegram, or by telling the assistant. A slip starts the run again, but nothing you reached is taken away.",
+  "empty": "Quit something or start doing something. Begin with one:",
+  "confirmDelete": "Delete «{{name}}» with all its days?",
+  "kinds": {
+    "alcohol": "Alcohol",
+    "smoking": "Smoking",
+    "gym": "Gym",
+    "custom": "My habit"
+  },
+  "start": {
+    "alcohol": "I quit drinking",
+    "smoking": "I quit smoking",
+    "gym": "I go to the gym",
+    "custom": "A habit of my own",
+    "build": "A new habit"
+  },
+  "goals": {
+    "quit": "Not at all",
+    "less": "Less",
+    "lessThan": "At most {{days}} day(s) a week",
+    "daily": "Every day",
+    "weekly": "A few days a week",
+    "weeklyTimes": "{{times}} day(s) a week"
+  },
+  "dialog": {
+    "edit": "Edit the habit",
+    "name": "What you quit",
+    "buildName": "What you do",
+    "nameHint": "Sugar, social media at night, energy drinks…",
+    "goal": "The goal",
+    "maxDays": "Days a week at most",
+    "maxDaysHint": "A week within it counts toward achievements",
+    "startedOn": "Counting from",
+    "unit": "Counted in (optional)",
+    "unitHint": {
+      "alcohol": "glasses, bottles…",
+      "smoking": "cigarettes",
+      "custom": "times, pieces…"
+    },
+    "ask": "Ask me in Telegram in the evening",
+    "askAt": "At",
+    "askHint": "«A day without it?» with «Yes» and «It happened». No answer — the day counts as clean.",
+    "start": "Start counting",
+    "timesPerWeek": "Days a week",
+    "buildNameHint": "Sport, reading, a walk, water…"
+  },
+  "card": {
+    "since": "since {{day}}",
+    "more": "More",
+    "streak": "days in a row",
+    "best": "best run: {{days}}",
+    "clean": "clean days: {{days}}",
+    "thisWeek": "this week: {{used}} of {{max}}",
+    "weeks": "weeks within the limit: {{weeks}}",
+    "calendar": "The last 12 weeks",
+    "calendarHint": "A click on a day marks it as a day with it, another click takes the mark off.",
+    "dayClean": "clean",
+    "dayUsed": "with it",
+    "usedToday": "It happened today",
+    "undoToday": "Undo today",
+    "howMuch": "How many {{unit}}? (empty — not counted)",
+    "weeksInRow": "weeks in a row",
+    "done": "days done: {{days}}",
+    "thisWeekDone": "this week: {{done}} of {{times}}",
+    "dayDone": "done",
+    "doneToday": "Done today",
+    "calendarHintBuild": "A click on a day marks it done, another click takes the mark off.",
+    "risk": "Tomorrow it may slip: {{chance}} in 10 (usually {{usual}} in 10)"
+  },
+  "widget": {
+    "days": "{{days}} d",
+    "empty": "Nothing tracked yet.",
+    "all": "Open"
+  },
+  "errors": {
+    "load": "The habits could not be loaded."
+  },
+  "emptyTitle": "Track what you give up or build"
+}

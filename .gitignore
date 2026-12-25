@@ -1,0 +1,77 @@
+# See https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+
+# compiled output
+dist
+tmp
+out-tsc
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.nx/cache
+.nx/workspace-data
+.cursor/rules/nx-rules.mdc
+.github/instructions/nx.instructions.md
+
+.angular
+.claude/settings.local.json
+.claude/worktrees
+.playwright-mcp
+
+vite.config.*.timestamp*
+vitest.config.*.timestamp*
+
+.nx/polygraph
+.nx/self-healing
+.nx/migrate-runs
+# local env (and the copy deploy.sh keeps before switching it to sync)
+.env
+.env.before-sync
+
+# server database dumps (deploy/compose.yml)
+deploy/backups/
+# copies of the server's dumps on the sync client (BACKUP_COPY_DIR)
+/backups/
+# the daily open copy of the data (OPEN_EXPORT_DIR)
+/exports/
+# your server's address for deploy.sh
+deploy/deploy.local.env
+# the key the Android app is signed with (its password is in deploy.local.env)
+deploy/*.keystore
+# the Firebase settings the Android app is built with (push notifications)
+deploy/google-services.json
+apps/mobile/android/app/google-services.json
+
+# Playwright (e2e/)
+e2e/test-results
+e2e/playwright-report

@@ -1,0 +1,142 @@
+<mat-sidenav-container class="container">
+  <mat-sidenav
+    #sidenav
+    [mode]="isMobile() ? 'over' : 'side'"
+    [opened]="!isMobile()"
+    class="sidenav"
+  >
+    <div class="brand-row">
+      <a class="brand" routerLink="/" (click)="isMobile() && sidenav.close()">
+        <span class="logo"><mat-icon>bolt</mat-icon></span>
+        <span class="brand-name">{{ 'core.appName' | transloco }}</span>
+      </a>
+      @if (!isMobile()) {
+        <pd-inbox-bell />
+      }
+    </div>
+
+    <button type="button" class="search" (click)="openPalette()">
+      <mat-icon>search</mat-icon>
+      <span>{{ 'core.palette.open' | transloco }}</span>
+      <kbd>Ctrl K</kbd>
+    </button>
+
+    <nav class="nav">
+      @for (item of mainNav(); track item.path) {
+        <ng-container *ngTemplateOutlet="navLink; context: {$implicit: item}" />
+      }
+      @for (group of groups(); track group.id) {
+        <button
+          type="button"
+          class="nav-group"
+          [attr.aria-expanded]="isOpen(group)"
+          (click)="toggle(group)"
+        >
+          <mat-icon>{{ group.icon }}</mat-icon>
+          <span>{{ 'core.nav.groups.' + group.id | transloco }}</span>
+          @if (!isOpen(group)) {
+            <span class="count">{{ group.items.length }}</span>
+          }
+          <mat-icon class="chevron">{{
+            isOpen(group) ? 'expand_less' : 'expand_more'
+          }}</mat-icon>
+        </button>
+        @if (isOpen(group)) {
+          <div class="nav-group-items">
+            @for (item of group.items; track item.path) {
+              <ng-container
+                *ngTemplateOutlet="navLink; context: {$implicit: item}"
+              />
+            }
+          </div>
+        }
+      }
+    </nav>
+
+    <nav class="nav bottom-nav">
+      @for (item of bottomNav(); track item.path) {
+        <ng-container *ngTemplateOutlet="navLink; context: {$implicit: item}" />
+      }
+    </nav>
+
+    <!-- Without a connection, or with changes that have not reached the server yet. -->
+    @if (!offline.online() || auth.offline() || offline.pending() > 0) {
+      <div class="offline" role="status">
+        <mat-icon>{{
+          offline.pending() > 0 ? 'cloud_upload' : 'cloud_off'
+        }}</mat-icon>
+        <span>
+          @if (!offline.online() || auth.offline()) {
+            {{ 'core.offline.offline' | transloco }}
+          }
+          @if (offline.pending() > 0) {
+            {{ 'core.offline.pending' | transloco: {count: offline.pending()} }}
+          }
+        </span>
+      </div>
+    }
+
+    @if (auth.user(); as user) {
+      <div class="user">
+        <span class="avatar" aria-hidden="true">{{ initials() }}</span>
+        <span class="user-text">
+          <span class="user-name">{{ user.displayName }}</span>
+          <span class="user-email">{{ user.email }}</span>
+        </span>
+        <button
+          matIconButton
+          [matTooltip]="'core.nav.logout' | transloco"
+          [attr.aria-label]="'core.nav.logout' | transloco"
+          (click)="auth.logout()"
+        >
+          <mat-icon>logout</mat-icon>
+        </button>
+      </div>
+    }
+
+    <ng-template #navLink let-item>
+      <a
+        class="nav-item"
+        [routerLink]="item.path"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{exact: item.path === '/'}"
+        (click)="isMobile() && sidenav.close()"
+      >
+        <mat-icon>{{ item.icon }}</mat-icon>
+        <span>{{ item.labelKey | transloco }}</span>
+      </a>
+    </ng-template>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    @if (isMobile()) {
+      <header class="mobile-bar">
+        <button matIconButton aria-label="Menu" (click)="sidenav.toggle()">
+          <mat-icon>menu</mat-icon>
+        </button>
+        <span class="logo small"><mat-icon>bolt</mat-icon></span>
+        <span class="brand-name">{{ 'core.appName' | transloco }}</span>
+        <pd-inbox-bell class="mobile-bell" [compact]="true" />
+        <button
+          matIconButton
+          class="mobile-search"
+          [attr.aria-label]="'core.palette.open' | transloco"
+          (click)="openPalette()"
+        >
+          <mat-icon>search</mat-icon>
+        </button>
+      </header>
+    }
+
+    <main class="content">
+      @if (demo()) {
+        <p class="demo-banner" role="note">
+          <mat-icon inline>science</mat-icon>
+          {{ 'core.demo.banner' | transloco }}
+        </p>
+      }
+      <router-outlet />
+    </main>
+    <pd-toast-host />
+  </mat-sidenav-content>
+</mat-sidenav-container>

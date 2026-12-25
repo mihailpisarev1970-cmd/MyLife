@@ -1,0 +1,170 @@
+.filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.month {
+  display: flex;
+  align-items: center;
+}
+
+.month-label {
+  min-width: 140px;
+  text-align: center;
+  font: var(--mat-sys-title-medium);
+  text-transform: capitalize;
+}
+
+.scope {
+  width: 200px;
+}
+
+.overview {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+// "Everything in PLN", one chip per other currency, and the main currency menu.
+.currency-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.main-currency {
+  margin-left: auto;
+}
+
+.conversion-note {
+  margin: -8px 0 0;
+  font: var(--mat-sys-body-small);
+  color: var(--mat-sys-on-surface-variant);
+}
+
+// Two cards side by side on wide screens, one under another on narrow ones.
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+// The chart is the main card: with upcoming payments next to it, it takes two thirds.
+@media (min-width: 1100px) {
+  .row.top:has(> :nth-child(2)) {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.tab-body {
+  padding: 16px 0;
+}
+
+.tab-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.tab-actions button {
+  flex-shrink: 0;
+}
+
+.hint {
+  margin: 0 auto 0 0;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.amount {
+  font: var(--mat-sys-title-small);
+  margin-right: 8px;
+  white-space: nowrap;
+}
+
+.inactive {
+  opacity: 0.55;
+}
+
+.padded {
+  padding: 16px;
+}
+
+.subscription-totals {
+  margin: 0 0 12px;
+  color: var(--mat-sys-on-surface-variant);
+
+  b {
+    color: var(--mat-sys-on-surface);
+  }
+}
+
+.suggestions,
+pd-leaks-card,
+pd-key-dates-card {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.contract-line {
+  color: var(--mat-sys-on-surface-variant);
+
+  &.late {
+    color: var(--mat-sys-error);
+  }
+}
+
+.warn {
+  color: var(--mat-sys-error);
+}
+
+.badge {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--mat-sys-tertiary-container);
+  color: var(--mat-sys-on-tertiary-container);
+  font: var(--mat-sys-label-small);
+}
+
+.price-up {
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.fab {
+  display: none;
+}
+
+// A phone: the month and the wallet on one line, adding as a button over the page.
+@media (max-width: 599px) {
+  .filters {
+    gap: 8px;
+  }
+  .scope {
+    flex: 1;
+    width: auto;
+    min-width: 140px;
+  }
+  .add {
+    display: none;
+  }
+  .fab {
+    display: inline-flex;
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 10;
+  }
+}

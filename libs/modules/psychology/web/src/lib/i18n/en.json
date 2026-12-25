@@ -1,0 +1,277 @@
+{
+  "title": "Psychology",
+  "about": "A place to watch yourself over time: how the mood moves and what happened. It describes and never diagnoses.",
+  "tabs": {
+    "patterns": "Patterns",
+    "checkups": "Check-ups",
+    "events": "Events",
+    "gentle": "Gentle day",
+    "briefs": "For an appointment",
+    "help": "Help"
+  },
+  "period": "Period",
+  "days": "{{days}} days",
+  "weekdays": {
+    "0": "Mon",
+    "1": "Tue",
+    "2": "Wed",
+    "3": "Thu",
+    "4": "Fri",
+    "5": "Sat",
+    "6": "Sun"
+  },
+  "feelings": {
+    "0": "Neutral",
+    "1": "Good",
+    "2": "Very good",
+    "-2": "Very hard",
+    "-1": "Hard"
+  },
+  "patterns": {
+    "empty": "No mood in this period yet. Mark the mood of a day in the diary — or tap it in the evening message of the bot — and the patterns appear here.",
+    "whatGoesWith": "What goes with a good day",
+    "average": "Average mood",
+    "ofFive": "out of 5",
+    "daysWithMood": "Days with a mood",
+    "bestDay": "The best day of the week",
+    "hardestDay": "The hardest day of the week",
+    "lowRun": "The longest low stretch",
+    "runDays": "{{days}} d in a row",
+    "since": "from {{date}}",
+    "byWeekday": "By the day of the week",
+    "byWeek": "Week by week",
+    "fewWeeks": "A second week with a mood is needed for a line.",
+    "duringEvents": "During the events",
+    "duringEventsHint": "The average mood of the days of each event, against the average of the period.",
+    "duringTreatment": "During treatment",
+    "duringTreatmentHint": "Medications of a psychiatrist or a psychotherapist and diagnoses of the mind from Health, with the average mood during each. What goes together, not the cause.",
+    "ongoing": "now",
+    "periodKinds": {
+      "medication": "medication",
+      "diagnosis": "diagnosis"
+    },
+    "days": "{{days}} d."
+  },
+  "checkups": {
+    "notDiagnosis": "These short questionnaires are a way to watch yourself over time, not a diagnosis. Only a specialist who talks to you can tell what a score means.",
+    "never": "Not filled in yet",
+    "take": "Fill in",
+    "deleteLast": "Delete the last one",
+    "confirmDelete": "Delete the last result?",
+    "careTitle": "You do not have to carry this alone",
+    "careText": "One of your answers speaks of thoughts of not wanting to live or of hurting yourself. Such thoughts are a sign of how hard things are, and they deserve attention. Please tell someone you trust, or a doctor or a psychologist. If you feel you may be in danger right now, call your local emergency number or a crisis line."
+  },
+  "events": {
+    "add": "A new event",
+    "edit": "Change the event",
+    "title": "What happened",
+    "from": "From",
+    "to": "To",
+    "toHint": "Empty: one day, or still going on",
+    "when": "How the time is told",
+    "byDates": "Dates",
+    "byAge": "Age",
+    "ageFrom": "Age, years",
+    "ageHint": "For example, 3",
+    "ageTo": "Up to the age of",
+    "ageToHint": "Empty: within one year",
+    "age": "Age: {{age}}",
+    "birthYear": "Your year of birth",
+    "birthYearHint": "Puts the events told by age in their place among the others",
+    "feeling": "How it felt",
+    "description": "Details",
+    "empty": "No events yet. Write down what happens in your life with its dates — or the age it happened at: a move, an illness, a trip, a new job.",
+    "confirmDelete": "Delete “{{title}}”?",
+    "export": "Save as a file",
+    "exportHint": "The events that touch the period — all of them when it is empty — as an Excel workbook or a Word document.",
+    "inPeriod": "Events in the file: {{count}}"
+  },
+  "tests": {
+    "who5": {
+      "name": "WHO-5 well-being",
+      "about": "Five statements about the last two weeks. The higher the score, the better the well-being.",
+      "intro": "For each statement choose what is closest to how you have felt over the last two weeks.",
+      "items": {
+        "1": "I have felt cheerful and in good spirits",
+        "2": "I have felt calm and relaxed",
+        "3": "I have felt active and vigorous",
+        "4": "I woke up feeling fresh and rested",
+        "5": "My daily life has been filled with things that interest me"
+      },
+      "answers": {
+        "0": "At no time",
+        "1": "Some of the time",
+        "2": "Less than half of the time",
+        "3": "More than half of the time",
+        "4": "Most of the time",
+        "5": "All of the time"
+      },
+      "bands": {
+        "low": "Low well-being — worth paying attention to",
+        "fine": "Well-being in the usual range"
+      }
+    },
+    "gad7": {
+      "name": "GAD-7 anxiety",
+      "about": "Seven questions about worry over the last two weeks. The lower the score, the calmer.",
+      "intro": "Over the last two weeks, how often have you been bothered by the following?",
+      "items": {
+        "1": "Feeling nervous, anxious or on edge",
+        "2": "Not being able to stop or control worrying",
+        "3": "Worrying too much about different things",
+        "4": "Trouble relaxing",
+        "5": "Being so restless that it is hard to sit still",
+        "6": "Becoming easily annoyed or irritable",
+        "7": "Feeling afraid as if something awful might happen"
+      },
+      "answers": {
+        "0": "Not at all",
+        "1": "Several days",
+        "2": "More than half the days",
+        "3": "Nearly every day"
+      },
+      "bands": {
+        "minimal": "Minimal",
+        "mild": "Mild",
+        "moderate": "Moderate — worth talking to a specialist",
+        "severe": "High — worth talking to a specialist"
+      }
+    },
+    "phq9": {
+      "name": "PHQ-9 low mood",
+      "about": "Nine questions about mood and energy over the last two weeks. The lower the score, the better.",
+      "intro": "Over the last two weeks, how often have you been bothered by the following?",
+      "items": {
+        "1": "Little interest or pleasure in doing things",
+        "2": "Feeling down, depressed or hopeless",
+        "3": "Trouble falling or staying asleep, or sleeping too much",
+        "4": "Feeling tired or having little energy",
+        "5": "Poor appetite or overeating",
+        "6": "Feeling bad about yourself — or that you are a failure or have let yourself or your family down",
+        "7": "Trouble concentrating on things, such as reading or watching television",
+        "8": "Moving or speaking so slowly that other people could have noticed — or the opposite, being so restless that you have been moving around a lot more than usual",
+        "9": "Thoughts that you would be better off dead, or of hurting yourself in some way"
+      },
+      "answers": {
+        "0": "Not at all",
+        "1": "Several days",
+        "2": "More than half the days",
+        "3": "Nearly every day"
+      },
+      "bands": {
+        "minimal": "Minimal",
+        "mild": "Mild",
+        "moderate": "Moderate — worth talking to a specialist",
+        "moderatelySevere": "Quite high — worth talking to a specialist",
+        "severe": "High — please talk to a specialist"
+      }
+    }
+  },
+  "reminder": {
+    "title": "A questionnaire on a schedule",
+    "hint": "A message in Telegram with the link, unless you took it within the period anyway",
+    "test": "Remind me of",
+    "off": "Nothing",
+    "every": "Every",
+    "days": "{{days}} days",
+    "at": "At"
+  },
+  "links": {
+    "who5": "Well-being (WHO-5)",
+    "gad7": "Anxiety (GAD-7)",
+    "phq9": "Depression (PHQ-9)"
+  },
+  "gentle": {
+    "title": "Gentle day",
+    "today": "Today",
+    "about": "For a hard day: one to three small steps instead of the whole list. Nothing is counted and nothing is missed.",
+    "offAbout": "If today is hard, turn on the gentle day and pick one to three small steps. The rest of the tasks stay where they are, nothing is moved.",
+    "turnOn": "Today is a hard day",
+    "pick": "Pick up to {{max}} small steps — or none at all",
+    "ownStep": "A step for today only",
+    "begin": "Start",
+    "change": "Change the steps",
+    "leave": "Leave the gentle day",
+    "done": "Done",
+    "smaller": "Smaller",
+    "notToday": "Not today",
+    "rest": "Rest",
+    "states": {
+      "open": "",
+      "done": "done",
+      "smaller": "the smaller one",
+      "notToday": "not today — that is fine",
+      "rest": "rest instead — that is fine"
+    },
+    "noSteps": "No steps today. Resting is enough.",
+    "nothingIsFine": "Doing nothing from this list is fine too.",
+    "enough": "That is enough for today.",
+    "library": "My small steps",
+    "libraryAbout": "Steps for a hard day, written on a better one. A smaller version helps when even the step is too much.",
+    "stepText": "A small step",
+    "stepSmaller": "An even smaller version",
+    "stepSmallerHint": "For example: \"tidy the room\" → \"take one cup to the kitchen\"",
+    "ideas": {
+      "water": "Drink a glass of water",
+      "eat": "Eat something",
+      "outside": "Go outside for five minutes",
+      "shower": "Take a shower",
+      "message": "Write to someone close",
+      "window": "Open the window"
+    },
+    "widgetOff": "An ordinary day. If it gets hard, tap here.",
+    "widgetStale": "A new day: tap to open it."
+  },
+  "brief": {
+    "about": "Gather your own records of a period into one page for a doctor or a psychologist: what changed, the questionnaires, the events and your questions. You pick every record; the file is made only when you ask, and is sent nowhere.",
+    "add": "A new brief",
+    "edit": "Change the brief",
+    "title": "Title",
+    "titleHint": "For example: psychiatrist",
+    "appointmentOn": "Appointment",
+    "from": "Period from",
+    "to": "to",
+    "checkups": "Questionnaires of the period",
+    "noCheckups": "No questionnaires in this period.",
+    "events": "Events of the period",
+    "noEvents": "No events in this period.",
+    "changes": "What changed",
+    "changesHint": "Sleep, appetite, energy, medication, what got easier or harder",
+    "questions": "Questions to ask",
+    "questionsHint": "What do I want to ask?",
+    "onePerLine": "One question a line",
+    "notes": "My notes",
+    "counts": "Questionnaires: {{checkups}} · events: {{events}} · questions: {{questions}}",
+    "export": "Word file",
+    "confirmDelete": "Delete the brief «{{title}}»?"
+  },
+  "help": {
+    "title": "When it is too hard",
+    "about": "You do not have to carry it alone. One of these is enough.",
+    "open": "Help, if it is too hard",
+    "write": "Write to {{name}} in Telegram",
+    "change": "Another person",
+    "noPerson": "Add someone close: one tap here opens a chat with them.",
+    "addPerson": "Add a close person",
+    "name": "Name",
+    "telegram": "Their Telegram",
+    "invalid": "A name and a Telegram username (5 letters or more) or a phone number with + are needed.",
+    "save": "Save",
+    "remove": "Remove",
+    "cancel": "Cancel",
+    "lines": "Crisis lines",
+    "otherCountries": "Other countries",
+    "anyCountry": "Lines of every other country (Find A Helpline)",
+    "allDay": "day and night",
+    "hours": "check the hours on its site",
+    "emergency": "Immediate danger: {{number}}",
+    "checked": "The numbers were checked on {{date}}.",
+    "countries": {
+      "PL": "Poland",
+      "UA": "Ukraine",
+      "DE": "Germany",
+      "GB": "United Kingdom",
+      "US": "United States"
+    }
+  }
+}

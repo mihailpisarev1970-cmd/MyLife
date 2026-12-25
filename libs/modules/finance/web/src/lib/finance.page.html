@@ -1,0 +1,444 @@
+<header class="page-header">
+  <h1 class="page-title">{{ 'finance.title' | transloco }}</h1>
+
+  <div class="filters">
+    <div class="month">
+      <button
+        matIconButton
+        [attr.aria-label]="'core.actions.previous' | transloco"
+        (click)="shiftMonth(-1)"
+      >
+        <mat-icon>chevron_left</mat-icon>
+      </button>
+      <span class="month-label">{{ monthDate() | date: 'LLLL yyyy' }}</span>
+      <button
+        matIconButton
+        [attr.aria-label]="'core.actions.next' | transloco"
+        (click)="shiftMonth(1)"
+      >
+        <mat-icon>chevron_right</mat-icon>
+      </button>
+    </div>
+
+    <mat-form-field subscriptSizing="dynamic" class="scope">
+      <mat-label>{{ 'finance.wallet' | transloco }}</mat-label>
+      <mat-select [value]="scope()" (valueChange)="scope.set($event)">
+        <mat-option value="">{{ 'finance.scope.all' | transloco }}</mat-option>
+        <mat-option value="personal">{{
+          'finance.scope.personal' | transloco
+        }}</mat-option>
+        @for (project of projects.value(); track project.id) {
+          <mat-option [value]="project.id">{{ project.name }}</mat-option>
+        }
+      </mat-select>
+    </mat-form-field>
+
+    <!-- Every way money comes in from outside: a statement, the bank, the cost sources. -->
+    <button matButton [matMenuTriggerFor]="importMenu">
+      <mat-icon>download</mat-icon> {{ 'finance.importMenu.title' | transloco }}
+    </button>
+    <mat-menu #importMenu="matMenu">
+      <button mat-menu-item (click)="importer.open()">
+        <mat-icon>upload_file</mat-icon>
+        {{ 'finance.statement.import' | transloco }}
+      </button>
+      <a
+        mat-menu-item
+        [routerLink]="integrations.path"
+        [queryParams]="integrations.queryParams"
+      >
+        <mat-icon>account_balance</mat-icon>
+        {{ 'finance.importMenu.bank' | transloco }}
+      </a>
+      <a
+        mat-menu-item
+        [routerLink]="integrations.path"
+        [queryParams]="integrations.queryParams"
+      >
+        <mat-icon>cloud_sync</mat-icon>
+        {{ 'finance.costSources.inSettings' | transloco }}
+      </a>
+    </mat-menu>
+    <pd-statement-import
+      #importer
+      [bare]="true"
+      (imported)="reloadImported()"
+    />
+    <button matButton="filled" class="add" (click)="openTransactionForm()">
+      <mat-icon>add</mat-icon> {{ 'finance.transaction.add' | transloco }}
+    </button>
+  </div>
+</header>
+
+<mat-tab-group
+  mat-stretch-tabs="false"
+  animationDuration="0ms"
+  [selectedIndex]="tab()"
+  (selectedIndexChange)="tab.set($event)"
+>
+  <!-- How the month went: totals, trend, categories, what is still to pay -->
+  <mat-tab [label]="'finance.tabs.overview' | transloco">
+    <div class="overview">
+      <div class="currency-bar">
+        @if (mainCurrency(); as main) {
+          <mat-chip-listbox
+            class="currencies"
+            [value]="showsMain() ? allInMain : currency()"
+            (change)="$event.value && selectCurrency($event.value)"
+            [attr.aria-label]="'finance.currency' | transloco"
+          >
+            <mat-chip-option [value]="allInMain">
+              {{ 'finance.main.all' | transloco: {currency: main} }}
+            </mat-chip-option>
+            @for (c of currencies(); track c) {
+              @if (c !== main) {
+                <mat-chip-option [value]="c">{{ c }}</mat-chip-option>
+              }
+            }
+          </mat-chip-listbox>
+          <button
+            matButton
+            [matMenuTriggerFor]="mainMenu"
+            class="main-currency"
+          >
+            <mat-icon>currency_exchange</mat-icon>
+            {{ 'finance.main.label' | transloco: {currency: main} }}
+          </button>
+          <mat-menu #mainMenu="matMenu">
+            <button mat-menu-item (click)="setMainCurrency(null)">
+              <mat-icon>{{
+                settings.value()?.mainCurrency === null ? 'check' : ''
+              }}</mat-icon>
+              {{ 'finance.main.auto' | transloco }}
+            </button>
+            @for (c of settings.value()?.supportedCurrencies ?? []; track c) {
+              <button mat-menu-item (click)="setMainCurrency(c)">
+                <mat-icon>{{
+                  settings.value()?.mainCurrency === c ? 'check' : ''
+                }}</mat-icon>
+                {{ c }}
+              </button>
+            }
+          </mat-menu>
+        }
+      </div>
+      @if (conversion(); as c) {
+        @if (c.foreign || c.approximate.length || c.missing.length) {
+          <p class="conversion-note">
+            {{ 'finance.main.rates' | transloco }}
+            @if (c.approximate.length) {
+              {{
+                'finance.main.approximate'
+                  | transloco: {currencies: c.approximate.join(', ')}
+              }}
+            }
+            @if (c.missing.length) {
+              {{
+                'finance.main.missing'
+                  | transloco: {currencies: c.missing.join(', ')}
+              }}
+            }
+          </p>
+        }
+      }
+
+      <pd-bank-balances />
+
+      <pd-net-worth-card />
+
+      <pd-finance-kpis
+        [current]="currentFlow()"
+        [previous]="previousFlow()"
+        [currency]="currency()"
+      />
+
+      <div class="row top">
+        <mat-card appearance="outlined">
+          <mat-card-header>
+            <mat-card-title>{{
+              'finance.cashFlow.title' | transloco
+            }}</mat-card-title>
+            <mat-card-subtitle>{{
+              'finance.cashFlow.subtitle' | transloco
+            }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <pd-cash-flow-chart
+              [months]="chartShown()"
+              [currency]="currency()"
+              [selected]="month()"
+              (selectMonth)="selectMonth($event)"
+            />
+          </mat-card-content>
+        </mat-card>
+
+        @if (isCurrentMonth()) {
+          <mat-card appearance="outlined">
+            <mat-card-header>
+              <mat-card-title>{{
+                'finance.upcoming.title' | transloco
+              }}</mat-card-title>
+              <mat-card-subtitle>{{
+                'finance.upcoming.subtitle' | transloco
+              }}</mat-card-subtitle>
+            </mat-card-header>
+            <mat-card-content>
+              <pd-upcoming-payments
+                [payments]="recurringPayments.value()"
+                [month]="month()"
+              />
+            </mat-card-content>
+          </mat-card>
+        }
+      </div>
+
+      <pd-budgets-card [month]="monthKey()" [categories]="knownCategories()" />
+
+      <pd-report-card [month]="monthKey()" />
+
+      <div class="row">
+        <mat-card appearance="outlined">
+          <mat-card-header>
+            <mat-card-title>{{
+              'finance.categories.title' | transloco
+            }}</mat-card-title>
+            <mat-card-subtitle>{{
+              'finance.categories.subtitle' | transloco
+            }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-card-content>
+            <pd-category-breakdown
+              [shares]="categoryShares()"
+              [currency]="currency()"
+              (selectCategory)="showCategory($event)"
+            />
+          </mat-card-content>
+        </mat-card>
+
+        <mat-card appearance="outlined">
+          <mat-card-header>
+            <mat-card-title>{{
+              'finance.recent.title' | transloco
+            }}</mat-card-title>
+          </mat-card-header>
+          <mat-card-content>
+            <pd-transaction-list
+              [compact]="true"
+              [transactions]="transactions.value()"
+              [projectNames]="projectNames()"
+              [mainCurrency]="mainCurrency()"
+              [limit]="recentCount"
+              (edit)="openTransactionForm($event)"
+              (remove)="removeTransaction($event)"
+            />
+          </mat-card-content>
+          @if (transactions.value().length > recentCount) {
+            <mat-card-actions align="end">
+              <button matButton (click)="tab.set(Tab.Transactions)">
+                {{ 'finance.recent.all' | transloco }}
+              </button>
+            </mat-card-actions>
+          }
+        </mat-card>
+      </div>
+    </div>
+  </mat-tab>
+
+  <!-- Every transaction of the month, by day -->
+  <mat-tab [label]="'finance.tabs.transactions' | transloco">
+    <div class="tab-body">
+      <pd-transaction-list
+        [transactions]="transactions.value()"
+        [projectNames]="projectNames()"
+        [mainCurrency]="mainCurrency()"
+        [(category)]="categoryFilter"
+        (edit)="openTransactionForm($event)"
+        (remove)="removeTransaction($event)"
+      />
+    </div>
+  </mat-tab>
+
+  <!-- Subscriptions and other recurring payments: servers, domains -->
+  <mat-tab [label]="'finance.tabs.recurring' | transloco">
+    <div class="tab-actions">
+      <p class="hint">{{ 'finance.recurring.hint' | transloco }}</p>
+      <button matButton="filled" (click)="openRecurringForm()">
+        <mat-icon>add</mat-icon> {{ 'finance.recurring.add' | transloco }}
+      </button>
+    </div>
+    @if (subscriptions.value(); as subs) {
+      @if (subs.perMonth > 0) {
+        <p class="subscription-totals">
+          {{ 'finance.recurring.perMonth' | transloco }}
+          <b>{{ subs.perMonth | currency: subs.currency }}</b> ·
+          {{ 'finance.recurring.perYear' | transloco }}
+          <b>{{
+            subs.perYear | currency: subs.currency : 'symbol' : '1.0-0'
+          }}</b>
+        </p>
+      }
+      @if (subs.usage.length) {
+        <mat-card appearance="outlined" class="suggestions">
+          <mat-card-header>
+            <mat-card-title>{{
+              'finance.recurring.usage.title' | transloco
+            }}</mat-card-title>
+            <mat-card-subtitle>{{
+              'finance.recurring.usage.hint' | transloco: {days: subs.usageDays}
+            }}</mat-card-subtitle>
+          </mat-card-header>
+          <mat-list>
+            @for (item of subs.usage; track item.id) {
+              <mat-list-item>
+                <mat-icon matListItemIcon [class.warn]="item.unused">
+                  {{ item.unused ? 'money_off' : 'check_circle' }}
+                </mat-icon>
+                <span matListItemTitle>{{ item.name }}</span>
+                <span matListItemLine>
+                  @if (item.unused) {
+                    {{ 'finance.recurring.usage.unused' | transloco }}
+                  } @else {
+                    @for (use of item.uses; track use.module) {
+                      @if (use.unitKey.endsWith('seconds')) {
+                        {{ use.amount | pdDuration }}
+                      } @else {
+                        {{ use.amount | number }}
+                      }
+                      {{ use.unitKey | transloco }}{{ $last ? '' : ' · ' }}
+                    }
+                  }
+                </span>
+                <div matListItemMeta class="meta">
+                  <span class="amount">{{
+                    item.amount | currency: item.currency
+                  }}</span>
+                </div>
+              </mat-list-item>
+            }
+          </mat-list>
+        </mat-card>
+      }
+      <pd-leaks-card
+        [subscriptions]="subs"
+        (add)="addHidden($event)"
+        (dismiss)="dismissHidden($event)"
+      />
+    }
+    <pd-key-dates-card [dates]="keyDates.value()" />
+    <mat-card appearance="outlined">
+      <mat-list>
+        @for (p of recurringPayments.value(); track p.id) {
+          <mat-list-item [class.inactive]="!p.isActive">
+            <mat-icon matListItemIcon>{{
+              p.isActive ? 'event_repeat' : 'pause_circle'
+            }}</mat-icon>
+            <span matListItemTitle>
+              {{ p.name }}
+              @if (p.trialEndsOn && p.trialEndsOn >= today) {
+                <span class="badge">{{
+                  'finance.recurring.trialUntil'
+                    | transloco: {date: (p.trialEndsOn | date: 'd MMM')}
+                }}</span>
+              }
+            </span>
+            <span matListItemLine>
+              {{ chargeDay(p) }} ·
+              {{
+                p.projectId
+                  ? projectNames().get(p.projectId)
+                  : ('finance.scope.personal' | transloco)
+              }}
+              · {{ p.category }}
+            </span>
+            @if (p.contract; as c) {
+              <span
+                matListItemLine
+                class="contract-line"
+                [class.late]="c.tooLate"
+              >
+                {{
+                  'finance.contract.line'
+                    | transloco
+                      : {
+                          end: (c.termEndsOn | date: 'd MMM y'),
+                          cancel: (c.cancelBy | date: 'd MMM y'),
+                        }
+                }}
+                @if (c.tooLate) {
+                  · {{ 'finance.contract.tooLate' | transloco }}
+                }
+                @if (c.startGuessed) {
+                  ·
+                  {{
+                    'finance.contract.guessed'
+                      | transloco: {date: (c.startedOn | date: 'd MMM y')}
+                  }}
+                }
+              </span>
+            }
+            <div matListItemMeta class="meta">
+              @if (p.priceHistory[0]; as was) {
+                <mat-icon
+                  class="price-up"
+                  [matTooltip]="
+                    'finance.recurring.priceWas'
+                      | transloco
+                        : {
+                            amount: (was.amount | currency: p.currency),
+                            date: (was.changedOn | date: 'd MMM y'),
+                          }
+                  "
+                  >{{
+                    was.amount < p.amount ? 'trending_up' : 'trending_down'
+                  }}</mat-icon
+                >
+              }
+              <span class="amount">{{ p.amount | currency: p.currency }}</span>
+              <button
+                matIconButton
+                [matTooltip]="'finance.letter.open' | transloco"
+                [attr.aria-label]="'finance.letter.open' | transloco"
+                (click)="openLetter(p)"
+              >
+                <mat-icon>edit_note</mat-icon>
+              </button>
+              <button
+                matIconButton
+                [attr.aria-label]="'core.actions.edit' | transloco"
+                (click)="openRecurringForm(p)"
+              >
+                <mat-icon>edit</mat-icon>
+              </button>
+              <button
+                matIconButton
+                [attr.aria-label]="'core.actions.delete' | transloco"
+                (click)="removeRecurring(p)"
+              >
+                <mat-icon>delete</mat-icon>
+              </button>
+            </div>
+          </mat-list-item>
+        } @empty {
+          <p class="empty padded">
+            {{ 'finance.recurring.empty' | transloco }}
+          </p>
+        }
+      </mat-list>
+    </mat-card>
+  </mat-tab>
+
+  <!-- Things to buy one day, their prices watched -->
+  <mat-tab [label]="'finance.tabs.wishlist' | transloco">
+    <pd-wishlist-tab [currency]="currency()" />
+  </mat-tab>
+</mat-tab-group>
+
+<!-- On a phone the header wraps into many lines: adding stays one tap away, bottom right. -->
+<button
+  matFab
+  class="fab"
+  [attr.aria-label]="'finance.transaction.add' | transloco"
+  (click)="openTransactionForm()"
+>
+  <mat-icon>add</mat-icon>
+</button>

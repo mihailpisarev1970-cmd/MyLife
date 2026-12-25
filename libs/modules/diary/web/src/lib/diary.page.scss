@@ -1,0 +1,340 @@
+.header-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.summary {
+  margin-bottom: 16px;
+
+  &.error {
+    border-color: var(--mat-sys-error);
+  }
+}
+
+.summary-text {
+  white-space: pre-wrap;
+  font: 1rem / 1.6 var(--pd-font);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 160px)) repeat(
+      auto-fit,
+      minmax(260px, 1fr)
+    );
+  align-items: start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 800px) {
+  .stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .tile.wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--pd-border);
+  border-radius: var(--pd-radius);
+  background: var(--pd-card);
+}
+
+.label {
+  font: 600 0.7rem / 1.2 var(--pd-font);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.value {
+  font: 800 1.5rem / 1 var(--pd-font-heading);
+}
+
+.calendar {
+  margin-bottom: 16px;
+
+  mat-card-header {
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.year-nav {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.year {
+  font: 700 1rem / 1 var(--pd-font-heading);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 340px) 1fr;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 16px;
+}
+
+// On a narrow screen the list goes above the editor.
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 0 12px;
+  height: 44px;
+  border: 1px solid var(--pd-border);
+  border-radius: 14px;
+  background: var(--pd-card);
+  color: var(--mat-sys-on-surface-variant);
+
+  &:focus-within {
+    border-color: var(--mat-sys-primary);
+  }
+
+  input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: none;
+    color: var(--mat-sys-on-surface);
+    font: 0.95rem / 1 var(--pd-font);
+  }
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.panel-title {
+  padding: 4px 4px 8px;
+  font: 700 0.9rem / 1.3 var(--pd-font-heading);
+}
+
+.month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.month-label {
+  font: 700 1rem / 1.2 var(--pd-font-heading);
+  text-transform: capitalize;
+}
+
+.today {
+  margin: 4px 0 8px;
+}
+
+.clear-tag {
+  align-self: flex-start;
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: none;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+
+  &:hover {
+    background: color-mix(in srgb, var(--mat-sys-on-surface) 5%, transparent);
+  }
+
+  &.active {
+    border-color: color-mix(in srgb, var(--mat-sys-primary) 40%, transparent);
+    background: color-mix(in srgb, var(--mat-sys-primary) 14%, transparent);
+  }
+}
+
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font: 600 0.9rem / 1.3 var(--pd-font);
+}
+
+.entry-icons {
+  display: flex;
+  gap: 2px;
+}
+
+.entry-date::first-letter {
+  text-transform: uppercase;
+}
+
+.entry-date.small {
+  font: 600 0.75rem / 1.2 var(--pd-font);
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.entry-preview {
+  font: 0.8rem / 1.4 var(--pd-font);
+  color: var(--mat-sys-on-surface-variant);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  mark {
+    border-radius: 4px;
+    padding: 0 2px;
+    color: inherit;
+    background: color-mix(in srgb, var(--mat-sys-tertiary) 35%, transparent);
+  }
+}
+
+.fragment-text {
+  font: 0.9rem / 1.45 var(--pd-font);
+}
+
+.muted {
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.mark-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+.mark-filter-label {
+  margin-right: 4px;
+  font: 600 0.7rem / 1.2 var(--pd-font);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.mark-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 30px;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: none;
+  color: inherit;
+  font-size: 16px;
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    background: color-mix(in srgb, var(--mat-sys-primary) 14%, transparent);
+  }
+
+  &.unused {
+    opacity: 0.45;
+  }
+
+  &.selected {
+    opacity: 1;
+    border-color: var(--mat-sys-primary);
+    background: var(--mat-sys-secondary-container);
+  }
+}
+
+.mark-count {
+  font: 600 0.7rem / 1 var(--pd-font);
+  color: var(--mat-sys-on-surface-variant);
+}
+
+// A row of the list: the entry, and a delete button that shows on hover (always on touch).
+.entry-row {
+  position: relative;
+
+  .entry {
+    padding-right: 44px;
+  }
+
+  .entry-delete {
+    position: absolute;
+    top: 4px;
+    right: 2px;
+    color: var(--mat-sys-on-surface-variant);
+    opacity: 0;
+    transition: opacity 0.15s;
+  }
+
+  &:hover .entry-delete,
+  .entry-delete:focus-visible {
+    opacity: 1;
+  }
+
+  @media (hover: none) {
+    .entry-delete {
+      opacity: 1;
+    }
+  }
+}
+
+.delete-all,
+.delete-all mat-icon {
+  color: var(--mat-sys-error);
+}
+.wrap {
+  max-width: 320px;
+  white-space: normal;
+  height: auto;
+  min-height: 48px;
+}
+
+// A diary message the quiet hours hold till the morning.
+.held,
+.held mat-icon {
+  color: var(--mat-sys-tertiary);
+}
+.held-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mat-sys-tertiary);
+}

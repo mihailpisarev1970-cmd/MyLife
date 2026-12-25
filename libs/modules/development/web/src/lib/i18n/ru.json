@@ -1,0 +1,247 @@
+{
+  "title": "Разработка",
+  "tabs": {
+    "github": "GitHub",
+    "wakatime": "WakaTime",
+    "summary": "Сводка",
+    "gitlab": "GitLab",
+    "bitbucket": "Bitbucket",
+    "repositories": "Репозитории"
+  },
+  "errors": {
+    "notFound": "Репозиторий не найден — или его сервис не подключён",
+    "duplicate": "Этот репозиторий уже отслеживается",
+    "invalidToken": "GitHub не принял токен",
+    "generic": "Что-то пошло не так. Попробуй ещё раз.",
+    "npmName": "Не похоже на имя npm-пакета",
+    "tokenRejected": "{{service}} не принял токен"
+  },
+  "oss": {
+    "syncNow": "Обновить",
+    "totalStars": "Всего звёзд",
+    "stars": "Звёзды",
+    "forks": "Форки",
+    "issues": "Issues",
+    "pulls": "PR",
+    "npmWeekly": "npm за неделю",
+    "perWeek": "за неделю",
+    "starsHistory": "Звёзды за 30 дней",
+    "historyCollecting": "История собирается: график появится со второго дня.",
+    "lastPush": "Последний push",
+    "syncError": "Ошибка синхронизации",
+    "repo": "Репозиторий (ссылка или owner/name)",
+    "npmPackage": "npm-пакет (необязательно)",
+    "confirmDelete": "Перестать отслеживать {{name}}? История будет удалена.",
+    "add": "Добавить репозиторий",
+    "addTitle": "Добавить репозиторий",
+    "addHint": "Твои публичные репозитории и репозитории твоих организаций появляются сами. Здесь можно добавить любой другой.",
+    "editNpm": "npm-пакет",
+    "npmHint": "Определяется сам, если пакет на npm ссылается на этот репозиторий; укажи здесь, если не нашёлся",
+    "npmPackageShort": "npm-пакет",
+    "repos": "Репозитории",
+    "ofTotal": "из {{count}}",
+    "week": "7 дней",
+    "language": "Язык",
+    "repository": "Репозиторий",
+    "search": "Поиск по названию или описанию",
+    "source": "Источник",
+    "all": "Все",
+    "show": "Показывать",
+    "relations": {
+      "owner": "Мои",
+      "organization": "Организации",
+      "manual": "Добавленные вручную"
+    },
+    "kinds": {
+      "forks": "Форки",
+      "archived": "Архивные",
+      "hidden": "Скрытые"
+    },
+    "badges": {
+      "fork": "форк",
+      "archived": "архив",
+      "hidden": "скрыт",
+      "private": "приватный"
+    },
+    "release": "Последний релиз",
+    "notify": "Уведомлять об issues, PR, релизах и рубежах звёзд",
+    "notifyOn": "Уведомления включены",
+    "hide": "Скрыть из списка, итогов и дайджеста",
+    "openRepo": "Открыть репозиторий",
+    "remove": "Перестать отслеживать",
+    "nothingFound": "Под фильтры ничего не подходит.",
+    "empty": "Репозиториев пока нет — нажми «Обновить», чтобы прочитать их с подключённых сервисов.",
+    "noTokenHint": "Репозитории читаются по твоему токену: добавь его в интеграциях — репозитории появятся сами, приватные тоже, если токену разрешено их читать.",
+    "widget": {
+      "title": "Open Source",
+      "week": "за 7 дн.",
+      "empty": "Твои публичные репозитории появятся здесь после подключения GitHub, GitLab или Bitbucket",
+      "open": "Открыть"
+    },
+    "repoHint": "Ссылка на GitHub, GitLab или Bitbucket; просто owner/name — это GitHub",
+    "service": "Сервис",
+    "noTokenTitle": "Подключи GitHub, GitLab или Bitbucket",
+    "noTokenStale": "Токен GitHub, GitLab или Bitbucket не подключён — список не обновляется.",
+    "visibility": "Видимость",
+    "visibilities": {
+      "public": "Open source",
+      "private": "Приватные"
+    }
+  },
+  "github": {
+    "token": {
+      "title": "Токен GitHub",
+      "hint": "Personal access token (classic) с правами «read:user», «repo» и «read:org»: по нему загружаются твои публичные репозитории (и репозитории твоих организаций) и аккаунт с приватными контрибуциями. Без «repo» приватные контрибуции считаются, но не делятся по типам; без «read:org» не попадут организации со скрытым членством.",
+      "label": "Personal access token",
+      "configured": "Токен сохранён (зашифрован на сервере)",
+      "remove": "Удалить токен",
+      "guide": {
+        "1": "GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic).",
+        "2": "Отметь права read:user, repo и read:org; срок действия — на твой выбор (когда истечёт, токен нужно заменить).",
+        "3": "Скопируй токен — GitHub показывает его один раз — и вставь сюда."
+      }
+    }
+  },
+  "account": {
+    "syncNow": "Обновить",
+    "syncedAt": "Обновлено",
+    "syncError": "Ошибка синхронизации",
+    "noTokenTitle": "Подключи {{service}}",
+    "noTokenHint": "Аккаунт читается по твоему токену: добавь его в интеграциях — статистика загрузится сама.",
+    "notLoaded": "Пока ничего не загружено — нажми «Обновить».",
+    "since": "на {{service}} с",
+    "currentStreak": "Текущая серия, дней",
+    "longestStreak": "Рекорд",
+    "today": "Сегодня",
+    "perWeek": "за 7 дней",
+    "totalContributions": "Всего контрибуций",
+    "busiestDay": "Лучший день",
+    "followers": "Подписчики",
+    "following": "Подписки",
+    "repos": "Репозитории",
+    "calendar": "Контрибуции",
+    "year": "Год",
+    "contributions": "Контрибуции",
+    "contributionsCount": "контрибуций: {{count}}",
+    "commits": "Коммиты",
+    "pullRequests": "Pull / merge requests",
+    "reviews": "Ревью",
+    "issues": "Issues",
+    "restricted": "Из них {{count}} — в приватных репозиториях, куда токен не видит: дай ему право «repo», чтобы разложить их на коммиты, PR и ревью.",
+    "byMonth": "По месяцам",
+    "languages": "Языки",
+    "languagesHint": "По объёму кода в твоих репозиториях",
+    "topRepos": "Топ репозиториев",
+    "private": "Приватный",
+    "followersHistory": "Подписчики за 90 дней",
+    "historyCollecting": "История собирается: график появится со второго дня.",
+    "calendarHint": {
+      "gitlab": "Построен по твоим событиям в GitLab — так же, как GitLab рисует свой календарь; события GitLab хранит три года.",
+      "bitbucket": "У Bitbucket нет календаря активности: он построен здесь по твоим коммитам и pull request’ам в репозиториях, которые видит токен."
+    }
+  },
+  "heatmap": {
+    "less": "Меньше",
+    "more": "Больше"
+  },
+  "digestOptions": {
+    "streak": "Напоминать о серии контрибуций (GitHub, GitLab, Bitbucket)"
+  },
+  "widget": {
+    "streak": "Серия, дней",
+    "doneToday": "сегодня: {{count}}",
+    "notYetToday": "сегодня пока ничего",
+    "contributions": "Контрибуции",
+    "week": "за 7 дней",
+    "coding": "Кодинг сегодня",
+    "empty": "Подключи GitHub, GitLab, Bitbucket или WakaTime в интеграциях",
+    "open": "Открыть"
+  },
+  "wakatime": {
+    "period": "Период",
+    "periods": {
+      "7": "7 дней",
+      "30": "30 дней",
+      "365": "Год"
+    },
+    "syncNow": "Обновить",
+    "syncedAt": "Обновлено",
+    "syncError": "Ошибка синхронизации",
+    "notConnectedTitle": "Подключи WakaTime",
+    "notConnectedHint": "WakaTime считает время, которое ты проводишь в редакторе. Добавь personal OAuth token в интеграциях — дашборд начнёт копировать твои дни.",
+    "today": "Сегодня",
+    "total": "За период",
+    "activeDays": "дней с кодингом: {{count}}",
+    "dailyAverage": "В день",
+    "dailyAverageHint": "в среднем, по дням с кодингом",
+    "bestDay": "Лучший день",
+    "allTime": "За всё время",
+    "since": "с",
+    "chart": "Время кодинга",
+    "projects": "Проекты",
+    "languages": "Языки",
+    "editors": "Редакторы",
+    "operatingSystems": "Операционные системы",
+    "historyHint": "Бесплатный тариф WakaTime хранит только последние дни, поэтому дашборд копирует каждый день к себе — история копится здесь со дня подключения.",
+    "empty": "Времени кодинга пока нет: WakaTime присылает его в течение часа после начала работы в редакторе.",
+    "key": {
+      "title": "Время кодинга",
+      "hint": "Personal OAuth token из wakatime.com/apps (обычный Secret API key с ноября 2026 работает только в плагинах). Хранится зашифрованным и используется только для чтения времени кодинга.",
+      "label": "Personal OAuth token",
+      "connected": "Подключено: {{username}}",
+      "disconnect": "Отключить",
+      "invalid": "WakaTime не принял токен",
+      "guide": {
+        "1": "Установи плагин WakaTime в свой редактор (wakatime.com/plugins) и войди: время начнёт считаться само.",
+        "2": "Открой wakatime.com/apps, создай приложение (публиковать не нужно) и выпусти personal token с правами read_summaries, read_heartbeats и read_stats.",
+        "3": "Вставь токен сюда. Последняя неделя скопируется сразу, дальше история копится здесь."
+      }
+    }
+  },
+  "summary": {
+    "emptyTitle": "Подключи GitHub, GitLab или Bitbucket",
+    "emptyHint": "Сводка складывает твою активность на всех подключённых сервисах: один календарь, одна серия.",
+    "calendar": "Контрибуции на всех сервисах",
+    "calendarHint": "День считает всё, что сделано на GitHub, GitLab и Bitbucket вместе",
+    "byService": "По сервисам"
+  },
+  "gitlab": {
+    "token": {
+      "title": "Токен GitLab (gitlab.com)",
+      "hint": "Personal access token с правами «read_api» и «read_user»: по нему загружаются твой аккаунт с активностью (включая приватные проекты) и твои публичные проекты вместе с проектами твоих групп.",
+      "guide": {
+        "1": "GitLab → аватар → Edit profile → Access tokens → Add new token.",
+        "2": "Отметь права read_api и read_user; срок действия — на твой выбор (GitLab даёт максимум год — когда истечёт, токен нужно заменить).",
+        "3": "Скопируй токен — GitLab показывает его один раз — и вставь сюда."
+      }
+    }
+  },
+  "bitbucket": {
+    "token": {
+      "title": "Bitbucket: e-mail и API-токен",
+      "hint": "Bitbucket входит по e-mail твоего аккаунта Atlassian и API-токену. По ним загружаются твои репозитории и твои коммиты и pull request’ы в них — из них строится календарь активности.",
+      "email": "E-mail аккаунта Atlassian",
+      "label": "API-токен",
+      "guide": {
+        "1": "Аккаунт Atlassian → Security → API tokens → Create API token with scopes.",
+        "2": "Выбери приложение Bitbucket и отметь права на чтение: account, workspace, repository и pull request.",
+        "3": "Скопируй токен — он показывается один раз.",
+        "4": "Введи здесь e-mail, под которым входишь в Atlassian, и токен."
+      }
+    }
+  },
+  "life": {
+    "day": "Вкладов в код: {{count}}",
+    "total": "Вкладов в код"
+  },
+  "links": {
+    "coding": "Время в коде (WakaTime)",
+    "stars": "Звёзды его репозиториев",
+    "commits": "Коммиты",
+    "project": "Кодинг проекта",
+    "language": "Кодинг на языке",
+    "hour": {
+      "coding": "Код (час)"
+    }
+  }
+}

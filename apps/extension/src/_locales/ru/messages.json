@@ -1,0 +1,608 @@
+{
+  "workstateTitle": {"message": "Рабочий контекст"},
+  "workstateHint": {
+    "message": "Сохраняется только публичный URL активной вкладки текущего окна в фокусе. Без заголовка, текста страницы, других вкладок и буфера обмена. Приватные и исключённые сайты запрещены. Это ручное действие не включает сбор активности."
+  },
+  "workstatePreview": {"message": "Предпросмотр текущего контекста"},
+  "workstatePreviewHint": {
+    "message": "Ниже полный очищенный запрос. До подтверждения ничего не отправляется. Предпросмотр действует 2 минуты и сбрасывается при изменении страницы, аккаунта или настроек приватности."
+  },
+  "workstateConfirm": {"message": "Подтвердить и сохранить"},
+  "workstateCancel": {"message": "Отмена"},
+  "workstateOpen": {"message": "Открыть сохранённые контексты"},
+  "workstateBusy": {"message": "Выполняется…"},
+  "workstateSaved": {"message": "Контекст сохранён."},
+  "workstateCanceled": {"message": "Отменено. Ничего не отправлено."},
+  "workstateExpired": {
+    "message": "Предпросмотр сброшен. Запросите текущий контекст заново."
+  },
+  "workstateFailed": {
+    "message": "Не удалось выполнить действие. Откройте разрешённую публичную страницу в окне в фокусе, проверьте вход и подключение. Если сохранение прервалось, перед повтором проверьте сохранённые контексты."
+  },
+  "telemetryConsent": {
+    "message": "Передавать активность чтения (необязательно)"
+  },
+  "telemetryHint": {
+    "message": "По умолчанию выключено. Каждые 5 минут в ваш дашборд передаются время активного чтения, глубина прокрутки, число копирований, очищенные публичные URL и разрешённые типы страниц/технологии. Без содержимого буфера обмена, выделения и полей форм. Приватные окна и исключённые сайты не учитываются. Выключение удаляет очередь; после нового входа нужно новое согласие."
+  },
+  "telemetryExclude": {"message": "Не учитывать активность на этом сайте"},
+  "extName": {
+    "message": "Personal Dashboard"
+  },
+  "extDescription": {
+    "message": "Ваш Personal Dashboard в браузере: заполняет и сохраняет пароли из хранилища (шифруется на этом устройстве), проверяет орфографию и грамматику, пока вы пишете, считает время на каждом сайте и закрывает отвлекающие сайты во время фокус-сессии."
+  },
+  "commandFill": {
+    "message": "Заполнить логин на этой странице"
+  },
+  "saveBarSave": {
+    "message": "Сохранить пароль для $1?"
+  },
+  "saveBarUpdate": {
+    "message": "Обновить пароль для $1?"
+  },
+  "saveBarLocked": {
+    "message": "Сохранить пароль для $1? Хранилище заблокировано."
+  },
+  "saveBarSignedOut": {
+    "message": "Сохранить пароль для $1? Сначала войдите в дашборд."
+  },
+  "saveBarUnlockButton": {
+    "message": "Ввести мастер-пароль"
+  },
+  "saveBarSignInButton": {
+    "message": "Войти"
+  },
+  "saveBarNoLogin": {
+    "message": "Без логина"
+  },
+  "saveBarNever": {
+    "message": "Никогда для этого сайта"
+  },
+  "saveBarNotNow": {
+    "message": "Не сейчас"
+  },
+  "saveBarSaveButton": {
+    "message": "Сохранить"
+  },
+  "saveBarUpdateButton": {
+    "message": "Обновить"
+  },
+  "retry": {
+    "message": "Повторить"
+  },
+  "signIn": {
+    "message": "Войти"
+  },
+  "signInTitle": {
+    "message": "Вход в ваш дашборд"
+  },
+  "signInHint": {
+    "message": "Адрес вашего дашборда и аккаунт. Пароли остаются зашифрованными: хранилище открывается только мастер-паролем."
+  },
+  "server": {
+    "message": "Адрес дашборда"
+  },
+  "email": {
+    "message": "Email"
+  },
+  "password": {
+    "message": "Пароль"
+  },
+  "codeTitle": {
+    "message": "Двухфакторный вход"
+  },
+  "codeHint": {
+    "message": "Код из приложения-аутентификатора или код восстановления."
+  },
+  "code": {
+    "message": "Код"
+  },
+  "unlock": {
+    "message": "Разблокировать"
+  },
+  "unlocking": {
+    "message": "Разблокировка…"
+  },
+  "lockedTitle": {
+    "message": "Хранилище заблокировано"
+  },
+  "masterPassword": {
+    "message": "Мастер-пароль"
+  },
+  "forgotMaster": {
+    "message": "Забыли? Ключ восстановления вводится на дашборде"
+  },
+  "noVaultHint": {
+    "message": "Создайте его на дашборде (раздел «Пароли»): выберите мастер-пароль и сохраните ключ восстановления. Потом разблокируйте здесь."
+  },
+  "openDashboard": {
+    "message": "Открыть дашборд"
+  },
+  "signOut": {
+    "message": "Выйти"
+  },
+  "search": {
+    "message": "Поиск"
+  },
+  "generator": {
+    "message": "Генератор паролей"
+  },
+  "lock": {
+    "message": "Заблокировать"
+  },
+  "neverSites": {
+    "message": "Исключённые сайты"
+  },
+  "loading": {
+    "message": "Загрузка…"
+  },
+  "unreadable": {
+    "message": "Не удалось открыть записей: $1."
+  },
+  "forThisSite": {
+    "message": "Для $1"
+  },
+  "allItems": {
+    "message": "Все"
+  },
+  "nothingFound": {
+    "message": "Ничего не найдено"
+  },
+  "fill": {
+    "message": "Заполнить"
+  },
+  "copyUsername": {
+    "message": "Копировать логин"
+  },
+  "copyPassword": {
+    "message": "Копировать пароль"
+  },
+  "copiedUsername": {
+    "message": "Логин скопирован"
+  },
+  "copiedPassword": {
+    "message": "Пароль скопирован"
+  },
+  "copyNote": {
+    "message": "Копировать заметку"
+  },
+  "copiedNote": {
+    "message": "Заметка скопирована"
+  },
+  "kindNote": {
+    "message": "Защищённая заметка"
+  },
+  "kindLogin": {
+    "message": "Логин"
+  },
+  "noForm": {
+    "message": "На этой странице нет формы входа"
+  },
+  "otherSite": {
+    "message": "Этот логин для $1, а страница — $2. Страница, похожая на чужой сайт, может быть фишингом. Всё равно заполнить?"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "fillAnyway": {
+    "message": "Всё равно заполнить"
+  },
+  "saved": {
+    "message": "Сохранено в хранилище"
+  },
+  "length": {
+    "message": "Длина"
+  },
+  "lengthValue": {
+    "message": "Длина: $1"
+  },
+  "strength_weak": {
+    "message": "Слабый"
+  },
+  "strength_fair": {
+    "message": "Средний"
+  },
+  "strength_strong": {
+    "message": "Надёжный"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "regenerate": {
+    "message": "Другой"
+  },
+  "digits": {
+    "message": "Цифры"
+  },
+  "symbols": {
+    "message": "Символы"
+  },
+  "copy": {
+    "message": "Копировать"
+  },
+  "fillNewPassword": {
+    "message": "Вставить на страницу"
+  },
+  "noNewPasswordField": {
+    "message": "На этой странице нет поля для пароля"
+  },
+  "offerAgain": {
+    "message": "Снова предлагать"
+  },
+  "neverSitesEmpty": {
+    "message": "Сохранение предлагается на всех сайтах."
+  },
+  "error_signed_out": {
+    "message": "Сессия закончилась: войдите снова."
+  },
+  "error_unreachable": {
+    "message": "Дашборд недоступен. Проверьте подключение."
+  },
+  "error_not_dashboard": {
+    "message": "По этому адресу дашборд не отвечает."
+  },
+  "error_insecure_server": {
+    "message": "Нужен адрес с https: по обычному http пароль можно перехватить."
+  },
+  "error_wrong_password": {
+    "message": "Неверный email или пароль."
+  },
+  "error_wrong_code": {
+    "message": "Неверный код."
+  },
+  "error_wrong_master": {
+    "message": "Неверный мастер-пароль."
+  },
+  "error_no_vault": {
+    "message": "Хранилище ещё не создано."
+  },
+  "error_locked": {
+    "message": "Хранилище заблокировано."
+  },
+  "error_not_allowed": {
+    "message": "Не разрешено."
+  },
+  "error_failed": {
+    "message": "Что-то пошло не так. Попробуйте ещё раз."
+  },
+  "updateReady": {
+    "message": "Новая версия готова."
+  },
+  "updateReload": {
+    "message": "Перезагрузить"
+  },
+  "updateOutdated": {
+    "message": "Вышла новая версия, но сюда она не пришла."
+  },
+  "updateHow": {
+    "message": "Как обновить"
+  },
+  "menuTitle": {
+    "message": "Personal Dashboard: логины"
+  },
+  "menuSignedOut": {
+    "message": "Войдите в расширение, чтобы заполнять логины здесь."
+  },
+  "menuNoVault": {
+    "message": "Сначала создайте хранилище паролей на дашборде."
+  },
+  "menuNoLogins": {
+    "message": "Для $1 нет сохранённых логинов."
+  },
+  "menuNoSuggestions": {
+    "message": "В хранилище пока нет email и логинов."
+  },
+  "menuStrongPassword": {
+    "message": "Использовать надёжный пароль"
+  },
+  "menuStrongPasswordHint": {
+    "message": "Заполнит оба поля и сразу сохранится в хранилище"
+  },
+  "menuOpenExtension": {
+    "message": "Открыть расширение"
+  },
+  "blockedFocusTitle": {
+    "message": "Идёт фокус-сессия"
+  },
+  "blockedFocusHint": {
+    "message": "$1 закрыт до $2, пока сессия не закончится."
+  },
+  "blockedLimitTitle": {
+    "message": "Время на $1 на сегодня вышло"
+  },
+  "blockedLimitHint": {
+    "message": "Сегодня: $1 из $2. Откроется завтра."
+  },
+  "blockedClose": {
+    "message": "Закрыть вкладку"
+  },
+  "blockedAnyway": {
+    "message": "Всё равно открыть на 5 минут"
+  },
+  "blockedHours": {
+    "message": "$1 ч $2 мин"
+  },
+  "blockedMinutes": {
+    "message": "$1 мин"
+  },
+  "writingBadge": {
+    "message": "Замечаний: $1. Нажмите, чтобы увидеть список и исправления"
+  },
+  "writingKind_spelling": {
+    "message": "Орфография"
+  },
+  "writingKind_grammar": {
+    "message": "Грамматика"
+  },
+  "writingKind_punctuation": {
+    "message": "Пунктуация"
+  },
+  "writingKind_style": {
+    "message": "Стиль"
+  },
+  "writingKind_typography": {
+    "message": "Типографика"
+  },
+  "writingKind_other": {
+    "message": "Другое"
+  },
+  "writingRemove": {
+    "message": "(удалить)"
+  },
+  "writingAddWord": {
+    "message": "Добавить «$1» в словарь"
+  },
+  "writingNeverShow": {
+    "message": "Больше не показывать"
+  },
+  "writingRewrite_fix": {
+    "message": "Исправить всё"
+  },
+  "writingRewrite_shorter": {
+    "message": "Короче"
+  },
+  "writingRewrite_polite": {
+    "message": "Вежливее"
+  },
+  "writingRewrite_formal": {
+    "message": "Деловито"
+  },
+  "writingRewrite_friendly": {
+    "message": "Дружелюбно"
+  },
+  "writingThinking": {
+    "message": "AI переписывает…"
+  },
+  "writingAccept": {
+    "message": "Заменить текст"
+  },
+  "writingDiscard": {
+    "message": "Отклонить"
+  },
+  "writingRewriteFailed": {
+    "message": "AI не смог переписать текст."
+  },
+  "assistant": {
+    "message": "Ассистент"
+  },
+  "assistantOnline": {
+    "message": "Браузер на связи: ассистент дашборда и AI-клиенты (Claude по MCP) могут пользоваться тем, что включено ниже."
+  },
+  "assistantOffline": {
+    "message": "Пока не на связи с дашбордом: подключится сам через несколько секунд."
+  },
+  "assistantTool_currentPage": {
+    "message": "Страница впереди: адрес, заголовок, выделенный текст"
+  },
+  "assistantTool_pageText": {
+    "message": "И текст этой страницы"
+  },
+  "assistantTool_openTabs": {
+    "message": "Открытые вкладки"
+  },
+  "assistantTool_openUrl": {
+    "message": "Открывать ссылки в новой вкладке"
+  },
+  "mcpTitle": {
+    "message": "Claude и другие AI-клиенты (MCP)"
+  },
+  "mcpHint": {
+    "message": "Claude Desktop, Claude Code и Cursor работают с вашим дашбордом по токену доступа на этом адресе."
+  },
+  "mcpName": {
+    "message": "Где используется"
+  },
+  "mcpNamePlaceholder": {
+    "message": "Claude Desktop дома"
+  },
+  "mcpScope": {
+    "message": "Доступ"
+  },
+  "mcpScopeRead": {
+    "message": "Только чтение"
+  },
+  "mcpScopeWrite": {
+    "message": "Чтение и изменение"
+  },
+  "mcpCreate": {
+    "message": "Создать токен"
+  },
+  "mcpOnce": {
+    "message": "Скопируйте токен сейчас: больше он показан не будет."
+  },
+  "mcpRevoke": {
+    "message": "Отозвать"
+  },
+  "mcpNoTokens": {
+    "message": "Токенов пока нет."
+  },
+  "mcpHowTo": {
+    "message": "Как подключить клиента — в дашборде"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "commandAssistant": {
+    "message": "Открыть ассистента сбоку страницы"
+  },
+  "sidepanelPlaceholder": {
+    "message": "Спросите ассистента… (Ctrl+V — вставить картинку)"
+  },
+  "sidepanelSend": {
+    "message": "Отправить"
+  },
+  "sidepanelNew": {
+    "message": "Новая беседа"
+  },
+  "sidepanelEmpty": {
+    "message": "Спросите что угодно о своём дашборде или об этой странице."
+  },
+  "sidepanelSignIn": {
+    "message": "Сначала войдите в дашборд во всплывающем окне расширения."
+  },
+  "sidepanelFailed": {
+    "message": "Ассистент не ответил: настроен ли AI в дашборде?"
+  },
+  "sidepanelThinking": {
+    "message": "Думаю…"
+  },
+  "sidepanelUsed": {
+    "message": "смотрел"
+  },
+  "sidepanelYes": {
+    "message": "Да"
+  },
+  "sidepanelNo": {
+    "message": "Нет"
+  },
+  "sidepanelQuickSummary": {
+    "message": "Кратко о странице"
+  },
+  "sidepanelQuickSummaryPrompt": {
+    "message": "Перескажи кратко, по пунктам, страницу, открытую в моём браузере."
+  },
+  "sidepanelQuickTask": {
+    "message": "В задачи"
+  },
+  "sidepanelQuickTaskPrompt": {
+    "message": "Добавь задачу прочитать страницу, открытую в моём браузере, со ссылкой на неё."
+  },
+  "sidepanelQuickExplain": {
+    "message": "Объясни выделенное"
+  },
+  "sidepanelQuickExplainPrompt": {
+    "message": "Объясни текст, который я выделил на странице в браузере."
+  },
+  "assistantPanel": {
+    "message": "Открыть сбоку страницы"
+  },
+  "writingBadgeClean": {
+    "message": "Ошибок не найдено"
+  },
+  "writingBadgeIdle": {
+    "message": "Текст здесь проверяет ваш дашборд"
+  },
+  "writingIssues": {
+    "message": "Замечаний: $1"
+  },
+  "writingFixAll": {
+    "message": "Исправить всё"
+  },
+  "writingOffHere": {
+    "message": "Не на этом сайте"
+  },
+  "writingSettings": {
+    "message": "Настройки"
+  },
+  "writingTitle": {
+    "message": "Проверка текста"
+  },
+  "writingNotSetUp": {
+    "message": "LanguageTool на сервере ещё не настроен: владелец задаёт его в Настройки → Интеграции."
+  },
+  "writingOffEverywhere": {
+    "message": "Проверка выключена в настройках дашборда."
+  },
+  "writingTurnOn": {
+    "message": "Включить"
+  },
+  "writingOnSite": {
+    "message": "Проверять на $1"
+  },
+  "writingOnSiteHint": {
+    "message": "Орфография и грамматика подчёркиваются по мере ввода; значок в углу поля открывает исправления."
+  },
+  "writingOffSiteHint": {
+    "message": "Поля этого сайта не проверяются."
+  },
+  "vaultTitle": {
+    "message": "Пароли"
+  },
+  "vaultOpenHint": {
+    "message": "Хранилище открыто."
+  },
+  "vaultLockedHint": {
+    "message": "Заблокировано. Мастер-пароль спрашивается, только когда нужен логин — здесь или по ключу в поле входа."
+  },
+  "vaultLogins": {
+    "message": "Логины"
+  },
+  "unlockToSave": {
+    "message": "Разблокируйте, чтобы сохранить логин для $1."
+  },
+  "writingChecking": {
+    "message": "Проверяю…"
+  },
+  "writingOffFailed": {
+    "message": "Не удалось выключить проверку на этом сайте. Это можно сделать в настройках раздела «Текст» на дашборде."
+  },
+  "wishTitle": {
+    "message": "Вишлист"
+  },
+  "wishHint": {
+    "message": "Дашборд будет следить за ценой и скажет, когда она упадёт."
+  },
+  "wishAdd": {
+    "message": "В вишлист"
+  },
+  "wishAdded": {
+    "message": "Добавлено в вишлист"
+  },
+  "wishAlready": {
+    "message": "Уже в вишлисте; цена с этой страницы записана."
+  },
+  "wishOpen": {
+    "message": "Открыть вишлист"
+  },
+  "sidepanelAttach": {
+    "message": "Прикрепить файл или картинку (скриншот можно вставить через Ctrl+V)"
+  },
+  "sidepanelAttachRemove": {
+    "message": "Убрать файл"
+  },
+  "sidepanelAttachReading": {
+    "message": "Читаю файл…"
+  },
+  "sidepanelAttachTruncated": {
+    "message": "$1 длинный: отправится только его начало"
+  },
+  "sidepanelAttachUnsupported": {
+    "message": "$1: читаются только PDF, Excel (.xlsx), CSV, текстовые файлы и картинки"
+  },
+  "sidepanelAttachEmpty": {
+    "message": "В $1 нет текста — похоже, это скан"
+  },
+  "sidepanelAttachNoVision": {
+    "message": "$1: ни одно ИИ-подключение не читает картинки — выберите его в дашборде: Настройки → ИИ"
+  },
+  "sidepanelAttachTooLarge": {
+    "message": "$1 больше 20 МБ"
+  },
+  "sidepanelAttachFailed": {
+    "message": "Не получилось прочитать $1"
+  },
+  "menuPressAgain": {
+    "message": "Меню было перекрыто или только открылось — нажмите ещё раз."
+  }
+}

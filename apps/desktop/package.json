@@ -1,0 +1,10 @@
+{
+  "name": "personal-dashboard-desktop",
+  "productName": "Personal Dashboard",
+  "version": "0.3.0",
+  "description": "Desktop app for Personal Dashboard",
+  "author": "romanrostislavovich",
+  "license": "MIT",
+  "main": "main.js",
+  "homepage": "https://github.com/romanrostislavovich/personal-dashboard"
+}

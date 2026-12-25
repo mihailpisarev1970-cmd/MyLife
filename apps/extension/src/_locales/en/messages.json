@@ -1,0 +1,606 @@
+{
+  "workstateTitle": {"message": "Work context"},
+  "workstateHint": {
+    "message": "Save only the public URL of the active tab in this focused window. No title, page text, other tabs or clipboard. Private and excluded sites are blocked. This manual action does not enable engagement tracking."
+  },
+  "workstatePreview": {"message": "Preview current context"},
+  "workstatePreviewHint": {
+    "message": "This is the complete sanitized request. Nothing is sent until you confirm. The preview expires after 2 minutes or when the page, account or privacy settings change."
+  },
+  "workstateConfirm": {"message": "Confirm and save"},
+  "workstateCancel": {"message": "Cancel"},
+  "workstateOpen": {"message": "Open saved contexts"},
+  "workstateBusy": {"message": "Working…"},
+  "workstateSaved": {"message": "Context saved."},
+  "workstateCanceled": {"message": "Canceled. Nothing sent."},
+  "workstateExpired": {
+    "message": "Preview discarded. Preview the current context again."
+  },
+  "workstateFailed": {
+    "message": "Could not complete this action. Use an allowed public page in the focused window and check your sign-in and connection. If saving was interrupted, check saved contexts before trying again."
+  },
+  "telemetryConsent": {"message": "Share browser engagement (optional)"},
+  "telemetryHint": {
+    "message": "Off by default. Sends active reading time, scroll depth, copy counts, sanitized public page URLs and allowlisted page types/technologies to your dashboard every 5 minutes. Never clipboard, selection or form text. Private windows and excluded sites are ignored. Turning off discards pending data; signing in again requires new consent."
+  },
+  "telemetryExclude": {"message": "Exclude this site from engagement"},
+  "extName": {
+    "message": "Personal Dashboard"
+  },
+  "extDescription": {
+    "message": "Your Personal Dashboard in the browser: fills and saves passwords from your vault (encrypted on this device), checks spelling and grammar as you write, counts the time on each site, and keeps distracting sites closed during a focus session."
+  },
+  "commandFill": {
+    "message": "Fill the login for this page"
+  },
+  "saveBarSave": {
+    "message": "Save the password for $1?"
+  },
+  "saveBarUpdate": {
+    "message": "Update the password for $1?"
+  },
+  "saveBarLocked": {
+    "message": "Save the password for $1? The vault is locked."
+  },
+  "saveBarSignedOut": {
+    "message": "Save the password for $1? Sign in to the dashboard first."
+  },
+  "saveBarUnlockButton": {
+    "message": "Enter the master password"
+  },
+  "saveBarSignInButton": {
+    "message": "Sign in"
+  },
+  "saveBarNoLogin": {
+    "message": "Without a login"
+  },
+  "saveBarNever": {
+    "message": "Never for this site"
+  },
+  "saveBarNotNow": {
+    "message": "Not now"
+  },
+  "saveBarSaveButton": {
+    "message": "Save"
+  },
+  "saveBarUpdateButton": {
+    "message": "Update"
+  },
+  "retry": {
+    "message": "Try again"
+  },
+  "signIn": {
+    "message": "Sign in"
+  },
+  "signInTitle": {
+    "message": "Sign in to your dashboard"
+  },
+  "signInHint": {
+    "message": "The address of your dashboard and your account. The passwords stay encrypted: the vault opens only with your master password."
+  },
+  "server": {
+    "message": "Dashboard address"
+  },
+  "email": {
+    "message": "Email"
+  },
+  "password": {
+    "message": "Password"
+  },
+  "codeTitle": {
+    "message": "Two-factor sign-in"
+  },
+  "codeHint": {
+    "message": "The code from your authenticator app, or a recovery code."
+  },
+  "code": {
+    "message": "Code"
+  },
+  "unlock": {
+    "message": "Unlock"
+  },
+  "unlocking": {
+    "message": "Unlocking…"
+  },
+  "lockedTitle": {
+    "message": "The vault is locked"
+  },
+  "masterPassword": {
+    "message": "Master password"
+  },
+  "forgotMaster": {
+    "message": "Forgot it? The recovery key works on the dashboard"
+  },
+  "noVaultHint": {
+    "message": "Create it on the dashboard (Passwords): choose a master password and keep the recovery key. Then unlock it here."
+  },
+  "openDashboard": {
+    "message": "Open the dashboard"
+  },
+  "signOut": {
+    "message": "Sign out"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "generator": {
+    "message": "Password generator"
+  },
+  "lock": {
+    "message": "Lock"
+  },
+  "neverSites": {
+    "message": "Ignored sites"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "unreadable": {
+    "message": "$1 item(s) could not be opened."
+  },
+  "forThisSite": {
+    "message": "For $1"
+  },
+  "allItems": {
+    "message": "Everything"
+  },
+  "nothingFound": {
+    "message": "Nothing found"
+  },
+  "fill": {
+    "message": "Fill"
+  },
+  "copyUsername": {
+    "message": "Copy the login"
+  },
+  "copyPassword": {
+    "message": "Copy the password"
+  },
+  "copiedUsername": {
+    "message": "The login is copied"
+  },
+  "copiedPassword": {
+    "message": "The password is copied"
+  },
+  "copyNote": {
+    "message": "Copy the note"
+  },
+  "copiedNote": {
+    "message": "The note is copied"
+  },
+  "kindNote": {
+    "message": "Secure note"
+  },
+  "kindLogin": {
+    "message": "Login"
+  },
+  "noForm": {
+    "message": "No login form on this page"
+  },
+  "otherSite": {
+    "message": "This login is for $1, and the page is $2. A page that looks like another site may be phishing. Fill it anyway?"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "fillAnyway": {
+    "message": "Fill anyway"
+  },
+  "saved": {
+    "message": "Saved to the vault"
+  },
+  "length": {
+    "message": "Length"
+  },
+  "lengthValue": {
+    "message": "Length: $1"
+  },
+  "strength_weak": {
+    "message": "Weak"
+  },
+  "strength_fair": {
+    "message": "Fair"
+  },
+  "strength_strong": {
+    "message": "Strong"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "regenerate": {
+    "message": "Another one"
+  },
+  "digits": {
+    "message": "Digits"
+  },
+  "symbols": {
+    "message": "Symbols"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "fillNewPassword": {
+    "message": "Fill into the page"
+  },
+  "noNewPasswordField": {
+    "message": "No password field on this page"
+  },
+  "offerAgain": {
+    "message": "Offer again"
+  },
+  "neverSitesEmpty": {
+    "message": "Saving is offered on every site."
+  },
+  "error_signed_out": {
+    "message": "The session is over: sign in again."
+  },
+  "error_unreachable": {
+    "message": "The dashboard cannot be reached. Check the connection."
+  },
+  "error_not_dashboard": {
+    "message": "No dashboard answers at this address."
+  },
+  "error_insecure_server": {
+    "message": "Use an https address: over plain http the password could be read on the way."
+  },
+  "error_wrong_password": {
+    "message": "Wrong email or password."
+  },
+  "error_wrong_code": {
+    "message": "Wrong code."
+  },
+  "error_wrong_master": {
+    "message": "Wrong master password."
+  },
+  "error_no_vault": {
+    "message": "The vault is not created yet."
+  },
+  "error_locked": {
+    "message": "The vault is locked."
+  },
+  "error_not_allowed": {
+    "message": "Not allowed."
+  },
+  "error_failed": {
+    "message": "Something went wrong. Try again."
+  },
+  "updateReady": {
+    "message": "A new version is ready."
+  },
+  "updateReload": {
+    "message": "Reload"
+  },
+  "updateOutdated": {
+    "message": "A new version is out, and it has not come here."
+  },
+  "updateHow": {
+    "message": "How to update"
+  },
+  "menuTitle": {
+    "message": "Personal Dashboard: logins"
+  },
+  "menuSignedOut": {
+    "message": "Sign in to the extension to fill logins here."
+  },
+  "menuNoVault": {
+    "message": "Create the password vault on the dashboard first."
+  },
+  "menuNoLogins": {
+    "message": "No saved logins for $1."
+  },
+  "menuNoSuggestions": {
+    "message": "No emails or logins in the vault yet."
+  },
+  "menuStrongPassword": {
+    "message": "Use a strong password"
+  },
+  "menuStrongPasswordHint": {
+    "message": "Fills both fields and is saved to the vault at once"
+  },
+  "menuOpenExtension": {
+    "message": "Open the extension"
+  },
+  "blockedFocusTitle": {
+    "message": "A focus session is on"
+  },
+  "blockedFocusHint": {
+    "message": "$1 stays closed until $2, when the session ends."
+  },
+  "blockedLimitTitle": {
+    "message": "The day's time on $1 is spent"
+  },
+  "blockedLimitHint": {
+    "message": "Today: $1 of $2. It opens again tomorrow."
+  },
+  "blockedClose": {
+    "message": "Close the tab"
+  },
+  "blockedAnyway": {
+    "message": "Open anyway for 5 minutes"
+  },
+  "blockedHours": {
+    "message": "$1 h $2 min"
+  },
+  "blockedMinutes": {
+    "message": "$1 min"
+  },
+  "writingBadge": {
+    "message": "Mistakes: $1. Click for the list and the fixes"
+  },
+  "writingKind_spelling": {
+    "message": "Spelling"
+  },
+  "writingKind_grammar": {
+    "message": "Grammar"
+  },
+  "writingKind_punctuation": {
+    "message": "Punctuation"
+  },
+  "writingKind_style": {
+    "message": "Style"
+  },
+  "writingKind_typography": {
+    "message": "Typography"
+  },
+  "writingKind_other": {
+    "message": "Other"
+  },
+  "writingRemove": {
+    "message": "(remove)"
+  },
+  "writingAddWord": {
+    "message": "Add “$1” to the dictionary"
+  },
+  "writingNeverShow": {
+    "message": "Never show this"
+  },
+  "writingRewrite_fix": {
+    "message": "Fix everything"
+  },
+  "writingRewrite_shorter": {
+    "message": "Shorter"
+  },
+  "writingRewrite_polite": {
+    "message": "More polite"
+  },
+  "writingRewrite_formal": {
+    "message": "Formal"
+  },
+  "writingRewrite_friendly": {
+    "message": "Friendly"
+  },
+  "writingThinking": {
+    "message": "The AI is rewriting…"
+  },
+  "writingAccept": {
+    "message": "Replace the text"
+  },
+  "writingDiscard": {
+    "message": "Discard"
+  },
+  "writingRewriteFailed": {
+    "message": "The AI could not rewrite the text."
+  },
+  "assistant": {
+    "message": "Assistant"
+  },
+  "assistantOnline": {
+    "message": "This browser is online: the dashboard's assistant and the AI clients (Claude over MCP) may use what is switched on below."
+  },
+  "assistantOffline": {
+    "message": "Not connected to the dashboard yet: it connects by itself in a moment."
+  },
+  "assistantTool_currentPage": {
+    "message": "The page in front: address, title, selected text"
+  },
+  "assistantTool_pageText": {
+    "message": "The text of that page too"
+  },
+  "assistantTool_openTabs": {
+    "message": "The open tabs"
+  },
+  "assistantTool_openUrl": {
+    "message": "Open links in a new tab"
+  },
+  "mcpTitle": {
+    "message": "Claude and other AI clients (MCP)"
+  },
+  "mcpHint": {
+    "message": "Claude Desktop, Claude Code and Cursor use your dashboard with an access token at this address."
+  },
+  "mcpName": {
+    "message": "Where it is used"
+  },
+  "mcpNamePlaceholder": {
+    "message": "Claude Desktop at home"
+  },
+  "mcpScope": {
+    "message": "Access"
+  },
+  "mcpScopeRead": {
+    "message": "Read only"
+  },
+  "mcpScopeWrite": {
+    "message": "Read and change"
+  },
+  "mcpCreate": {
+    "message": "Create a token"
+  },
+  "mcpOnce": {
+    "message": "Copy the token now: it will not be shown again."
+  },
+  "mcpRevoke": {
+    "message": "Revoke"
+  },
+  "mcpNoTokens": {
+    "message": "No tokens yet."
+  },
+  "mcpHowTo": {
+    "message": "How to connect a client — on the dashboard"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "commandAssistant": {
+    "message": "Open the assistant beside the page"
+  },
+  "sidepanelPlaceholder": {
+    "message": "Ask the assistant… (Ctrl+V pastes a picture)"
+  },
+  "sidepanelSend": {
+    "message": "Send"
+  },
+  "sidepanelNew": {
+    "message": "New conversation"
+  },
+  "sidepanelEmpty": {
+    "message": "Ask anything about your dashboard, or about this page."
+  },
+  "sidepanelSignIn": {
+    "message": "Sign in to the dashboard in the extension's popup first."
+  },
+  "sidepanelFailed": {
+    "message": "The assistant did not answer: is the AI set up on the dashboard?"
+  },
+  "sidepanelThinking": {
+    "message": "Thinking…"
+  },
+  "sidepanelUsed": {
+    "message": "looked at"
+  },
+  "sidepanelYes": {
+    "message": "Yes"
+  },
+  "sidepanelNo": {
+    "message": "No"
+  },
+  "sidepanelQuickSummary": {
+    "message": "Sum up this page"
+  },
+  "sidepanelQuickSummaryPrompt": {
+    "message": "Sum up the page open in my browser in a few points."
+  },
+  "sidepanelQuickTask": {
+    "message": "Save to tasks"
+  },
+  "sidepanelQuickTaskPrompt": {
+    "message": "Add a task to read the page open in my browser, with its link."
+  },
+  "sidepanelQuickExplain": {
+    "message": "Explain the selection"
+  },
+  "sidepanelQuickExplainPrompt": {
+    "message": "Explain the text I selected on the page in my browser."
+  },
+  "assistantPanel": {
+    "message": "Open beside the page"
+  },
+  "writingBadgeClean": {
+    "message": "No mistakes found"
+  },
+  "writingBadgeIdle": {
+    "message": "The writing here is checked by your dashboard"
+  },
+  "writingIssues": {
+    "message": "Mistakes: $1"
+  },
+  "writingFixAll": {
+    "message": "Fix all"
+  },
+  "writingOffHere": {
+    "message": "Not on this site"
+  },
+  "writingSettings": {
+    "message": "Settings"
+  },
+  "writingTitle": {
+    "message": "Writing check"
+  },
+  "writingNotSetUp": {
+    "message": "LanguageTool is not set up on the server yet: the owner sets it in Settings → Integrations."
+  },
+  "writingOffEverywhere": {
+    "message": "The check is off in the settings of the dashboard."
+  },
+  "writingTurnOn": {
+    "message": "Turn on"
+  },
+  "writingOnSite": {
+    "message": "Check on $1"
+  },
+  "writingOnSiteHint": {
+    "message": "Spelling and grammar are underlined as you type; the badge in the corner of a field opens the fixes."
+  },
+  "writingOffSiteHint": {
+    "message": "Fields of this site are left alone."
+  },
+  "vaultTitle": {
+    "message": "Passwords"
+  },
+  "vaultOpenHint": {
+    "message": "The vault is open here."
+  },
+  "vaultLockedHint": {
+    "message": "Locked. The master password is asked only when a login is wanted — here, or from the key in a login field."
+  },
+  "vaultLogins": {
+    "message": "Logins"
+  },
+  "unlockToSave": {
+    "message": "Unlock to save the login for $1."
+  },
+  "writingChecking": {
+    "message": "Checking…"
+  },
+  "writingOffFailed": {
+    "message": "Could not turn it off for this site. It can be done in the settings of Writing on the dashboard."
+  },
+  "wishTitle": {
+    "message": "Wishlist"
+  },
+  "wishHint": {
+    "message": "The dashboard will watch its price and tell when it drops."
+  },
+  "wishAdd": {
+    "message": "To the wishlist"
+  },
+  "wishAdded": {
+    "message": "Added to the wishlist"
+  },
+  "wishAlready": {
+    "message": "In the wishlist already; the price seen here is noted."
+  },
+  "wishOpen": {
+    "message": "Open the wishlist"
+  },
+  "sidepanelAttach": {
+    "message": "Attach a file or a picture (a screenshot can be pasted with Ctrl+V)"
+  },
+  "sidepanelAttachRemove": {
+    "message": "Remove the file"
+  },
+  "sidepanelAttachReading": {
+    "message": "Reading the file…"
+  },
+  "sidepanelAttachTruncated": {
+    "message": "$1 is long: only its beginning will be sent"
+  },
+  "sidepanelAttachUnsupported": {
+    "message": "$1: only PDF, Excel (.xlsx), CSV, text files and pictures can be read"
+  },
+  "sidepanelAttachEmpty": {
+    "message": "$1 has no text — probably a scan"
+  },
+  "sidepanelAttachNoVision": {
+    "message": "$1: none of the AI connections reads pictures — pick one in the dashboard: Settings → AI"
+  },
+  "sidepanelAttachTooLarge": {
+    "message": "$1 is larger than 20 MB"
+  },
+  "sidepanelAttachFailed": {
+    "message": "Could not read $1"
+  },
+  "menuPressAgain": {
+    "message": "The menu was covered or had just opened — press again."
+  }
+}

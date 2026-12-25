@@ -1,0 +1,162 @@
+{
+  "title": "Music",
+  "recent": "Recently played",
+  "plays": "plays",
+  "now": {
+    "playing": "Now playing",
+    "paused": "Paused",
+    "last": "Last track",
+    "nothing": "Nothing is playing"
+  },
+  "stats": {
+    "today": "Today",
+    "total": "Total scrobbles",
+    "byDay": "Plays over 30 days"
+  },
+  "periods": {
+    "7day": "Week",
+    "1month": "Month",
+    "12month": "Year",
+    "overall": "All time"
+  },
+  "tops": {
+    "title": "Top",
+    "artists": "Artists",
+    "tracks": "Tracks",
+    "albums": "Albums",
+    "empty": "No data for this period",
+    "genres": "Genres",
+    "genreHint": "The share of the period's plays; a play counts for every genre of its artist (Last.fm tags)"
+  },
+  "connect": {
+    "lastfmDescription": "Listening history, stats and tops",
+    "lastfmHint": "Enter your Last.fm username and an API key: create one at last.fm/api/account/create (any app name, callback can be empty). The key is stored encrypted on the server.",
+    "username": "Last.fm username",
+    "connect": "Connect",
+    "connectedAs": "Connected as",
+    "synced": "History updated",
+    "syncNow": "Update",
+    "disconnect": "Disconnect",
+    "confirmDisconnect": "Disconnect Last.fm? Already loaded history will stay.",
+    "spotifyDescription": "“Now playing” with cover art and progress",
+    "spotifyNotConfigured": "Not set up yet: the owner of the dashboard sets the keys of a Spotify app here.",
+    "spotifyHint": "The Spotify sign-in page will open. Only access to the current track is requested.",
+    "spotifyConnected": "Spotify is connected",
+    "invalid": "The service rejected the data — check the username and key",
+    "error": "Something went wrong. Please try later.",
+    "spotify": {
+      "connected": "Spotify is connected",
+      "error": "Could not connect Spotify"
+    },
+    "redirectUri": "Redirect URI of the app:",
+    "clientId": "Client ID",
+    "clientSecret": "Client Secret",
+    "source": "Source of plays",
+    "sourceHint": "New plays are loaded from the chosen service every 15 minutes; statistics and tops are counted from the whole stored history.",
+    "sourceNotConnected": "The chosen source is not connected — connect it below.",
+    "listenbrainzDescription": "Free listening history: a public profile, no key",
+    "listenbrainzHint": "Enter your ListenBrainz username: listens are public, no key is needed.",
+    "listenbrainzUsername": "ListenBrainz username",
+    "confirmDisconnectListenbrainz": "Disconnect ListenBrainz? Already loaded history will stay.",
+    "lastfmPro": "Since 1 December 2026 Last.fm gives the history only to an API key of a Pro account."
+  },
+  "history": {
+    "progress": "All-time history: {{imported}} of {{total}} plays imported",
+    "complete": "The whole Last.fm history is here: {{count}} plays. New ones are added every 15 minutes.",
+    "running": "Importing — you can close the page, it runs on the server.",
+    "paused": "Imported in portions every 15 minutes. You can import the rest right away.",
+    "start": "Import all history"
+  },
+  "widget": {
+    "today": "Today: {{count}}",
+    "empty": "Connect Last.fm or Spotify in the Music section",
+    "open": "Open"
+  },
+  "noSource": "No music sources yet: connect Last.fm, ListenBrainz or Spotify to see your history, statistics and tops.",
+  "guide": {
+    "lastfm": {
+      "1": "Sign up at last.fm and turn on scrobbling in what you listen with (for Spotify: last.fm → Settings → Applications → Spotify).",
+      "2": "Open last.fm/api/account/create: any application name, the other fields may stay empty; copy the API key.",
+      "3": "Type your Last.fm user name and the key here: the history is imported in the background."
+    },
+    "spotify": {
+      "1": "Open developer.spotify.com/dashboard and create an app (any name).",
+      "2": "As its Redirect URI, add the address shown under “Server key” below (Spotify does not accept localhost — use 127.0.0.1 locally).",
+      "3": "Paste its Client ID and Client Secret into “Server key” below and save.",
+      "4": "Press “Connect” here and allow access in Spotify."
+    },
+    "soundcloud": {
+      "1": "Open your profile on soundcloud.com and copy its address — https://soundcloud.com/your-name. That is enough for public tracks.",
+      "2": "For private tracks: sign in to soundcloud.com, open the developer tools (F12) → Application → Cookies → https://soundcloud.com.",
+      "3": "Copy the value of the oauth_token cookie and paste it here as the token.",
+      "4": "The token gives full access to your SoundCloud account: it is stored encrypted on your server and sent only to SoundCloud. It expires when you sign out — then connect again."
+    },
+    "listenbrainz": {
+      "1": "Sign in at listenbrainz.org with a MusicBrainz account (create one at musicbrainz.org if you have none).",
+      "2": "Connect what you listen with: for Spotify — listenbrainz.org → Settings → Connect services → Spotify, allow recording listens; other players (Web Scrobbler, Pano Scrobbler) take the user token from Settings.",
+      "3": "Type your ListenBrainz username here: it becomes the source of plays, and plays newer than the stored ones are loaded at once."
+    }
+  },
+  "tabs": {
+    "listening": "Listening",
+    "soundcloud": "SoundCloud"
+  },
+  "soundcloud": {
+    "plays": "Plays",
+    "week": "7 days",
+    "perWeek": "in 7 days",
+    "likes": "Likes",
+    "reposts": "Reposts",
+    "comments": "Comments",
+    "followers": "Followers",
+    "tracks": "Tracks",
+    "track": "Track",
+    "published": "Uploaded",
+    "private": "Private",
+    "playsHistory": "Plays of all tracks over 30 days",
+    "trackedSince": "Counted since",
+    "historyCollecting": "Collecting history: SoundCloud gives only the current numbers, so the chart appears from the second day.",
+    "notifyOn": "Notifications on: new comments and play milestones",
+    "notifyOff": "Notifications off for this track",
+    "noTracks": "The profile has no tracks yet.",
+    "emptyTitle": "Connect SoundCloud",
+    "emptyHint": "Your own tracks and mixes with their plays, likes, reposts and comments. Paste the link to your profile in the integrations.",
+    "widgetEmpty": "Connect SoundCloud in the integrations",
+    "connect": {
+      "description": "Your own tracks: plays, likes, reposts, comments",
+      "hint": "Paste the link to your profile. The token is needed only for private tracks.",
+      "profile": "Link to the profile",
+      "token": "Sign-in token (optional)",
+      "withToken": "With a sign-in token: private tracks are counted too.",
+      "withoutToken": "Without a token: only public tracks.",
+      "unofficial": "SoundCloud gives no official access without a request, so the dashboard reads what the SoundCloud site reads. It may stop working when SoundCloud changes the site.",
+      "confirmDisconnect": "Disconnect SoundCloud? The saved history of plays will be deleted."
+    },
+    "synced": "Updated"
+  },
+  "life": {
+    "day": "{{plays}} songs, most of all {{artist}} ({{topPlays}})",
+    "plays": "Songs listened to",
+    "topArtist": "most of all {{artist}} ({{topPlays}})",
+    "topArtists": "top: {{artists}}"
+  },
+  "links": {
+    "plays": "Music plays",
+    "genre": "Plays of a genre",
+    "listening": "Music started"
+  },
+  "usage": {
+    "plays": "plays"
+  },
+  "share": {
+    "title": "Share",
+    "openYoutube": "Open in YouTube Music",
+    "openSpotify": "Open in Spotify",
+    "copyYoutube": "Copy the YouTube Music link",
+    "copySpotify": "Copy the Spotify link",
+    "send": "Send…",
+    "copied": "Link copied",
+    "finding": "Looking for the song…",
+    "search": "(search)"
+  }
+}

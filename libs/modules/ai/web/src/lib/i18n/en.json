@@ -1,0 +1,169 @@
+{
+  "title": "AI",
+  "intro": "Connect AI to ask about your data in plain language: diary, finance, birthdays, websites, music, games. It also enables the morning digest in Telegram, the /ask bot command and diary summaries.",
+  "history": {
+    "title": "History",
+    "new": "New conversation",
+    "untitled": "Empty conversation",
+    "remove": "Delete the conversation",
+    "empty": "No conversations yet"
+  },
+  "placeholder": "Ask anything about your data… (Enter to send, Shift+Enter for a new line, Ctrl+V pastes a picture)",
+  "thinking": "Thinking and checking your data…",
+  "sources": "Looked at:",
+  "attach": {
+    "hint": "Attach a file: a bank statement, a receipt, a picture… (PDF, Excel, CSV, text, images). A screenshot can be pasted with Ctrl+V",
+    "remove": "Remove file",
+    "tooLarge": "{{name}} is larger than 20 MB",
+    "unsupported": "{{name}}: only PDF, Excel (.xlsx), CSV, text files and pictures can be read",
+    "empty": "{{name}} has no text — probably a scan. Export it as a PDF with text or CSV",
+    "no-vision": "{{name}}: none of the AI connections reads pictures — pick one in the settings below (OpenAI, or a vision model of Ollama)",
+    "failed": "Could not read {{name}}",
+    "truncated": "{{name}} is long: only its beginning will be sent"
+  },
+  "emptyHint": "For example:",
+  "suggestions": {
+    "birthdays": "Which birthdays are this week and what could I give?",
+    "spending": "How much did I spend this month and on what?",
+    "sites": "How are my websites doing?",
+    "diary": "What did I write in my diary last week?",
+    "music": "My top artists this month"
+  },
+  "settings": {
+    "title": "AI settings",
+    "privacy": "Data needed for an answer is sent to the selected provider. For full privacy, use a local model via Ollama.",
+    "provider": "Provider",
+    "providers": {
+      "deepseek": "DeepSeek",
+      "openai": "OpenAI",
+      "ollama": "Ollama (local)",
+      "polza": "Polza.ai",
+      "custom": "Other (OpenAI-compatible)"
+    },
+    "model": "Model",
+    "baseUrl": "API URL",
+    "apiKey": "API key",
+    "apiKeySaved": "saved — leave empty to keep it",
+    "apiKeyHint": "Stored encrypted on the server. Not needed for Ollama.",
+    "morningDigest": "Morning digest: the weather and what changed since yesterday (stars, websites, birthdays, payments, game records, music)",
+    "morningDigestTime": "Send at (your time)",
+    "save": "Save and verify",
+    "connectionFailed": "Could not connect: check the URL, model and key"
+  },
+  "errors": {
+    "api": "The AI provider returned an error. Check the key and balance in the settings or switch to another connection.",
+    "generic": "Something went wrong. Please try again.",
+    "action": "It did not work: no connection to the server, or it answered with an error. Try again."
+  },
+  "widget": {
+    "subtitle": "Ask about your data"
+  },
+  "connections": {
+    "title": "Connections",
+    "add": "Add connection",
+    "edit": "Edit connection",
+    "name": "Name",
+    "active": "Active",
+    "use": "Use",
+    "empty": "No connections yet: add one to start using AI.",
+    "checking": "Checking…",
+    "confirmDelete": "Delete the “{{name}}” connection and its key?"
+  },
+  "speech": {
+    "title": "Voice messages in Telegram",
+    "hint": "The bot turns a voice message into text, then processes it as a normal request: it looks up your dashboard data (calendar, diary and other modules) and can add entries when you ask. For Polza.ai, use openai/whisper-1 or openai/gpt-4o-mini-transcribe. For AIDostub, choose “Automatic” or “gpt-6.3-astra”; DeepSeek has no speech recognition.",
+    "connection": "Connection",
+    "auto": "Automatically — the first OpenAI connection",
+    "model": "Recognition model",
+    "modelAuto": "Automatic (recommended)",
+    "modelChatAudio": "gpt-6.3-astra — audio via AI chat"
+  },
+  "privacy": {
+    "title": "What the AI sees",
+    "hint": "A switched-off module sends nothing to the AI provider: the assistant cannot read or change it, the morning digest and diary summaries leave it out. A module may have a connection of its own (say, a local Ollama for Health): its requests go only there, and its data stays out of the chat, the digest and the stories of Life.",
+    "shared": "Shared connection",
+    "connection": "The AI connection of {{module}}",
+    "mcp": "Give {{module}} to MCP clients too (Claude Desktop, Cursor: a cloud model)"
+  },
+  "log": {
+    "title": "What the assistant changed",
+    "show": "Show the log",
+    "empty": "The assistant has not changed anything yet",
+    "outcome": {
+      "done": "done",
+      "asked": "asked to confirm",
+      "failed": "failed",
+      "undone": "undone"
+    },
+    "undo": "Undo",
+    "undoConflict": "Changed again since: undoing would overwrite that change",
+    "undoFailed": "Could not undo it"
+  },
+  "guide": {
+    "deepseek": {
+      "1": "Open platform.deepseek.com, sign in and top up the balance (a few dollars last long).",
+      "2": "API keys → Create new API key; copy it — it is shown once.",
+      "3": "Press “Add a connection”, choose DeepSeek and paste the key; the address and the model are filled in."
+    },
+    "openai": {
+      "1": "Open platform.openai.com, sign in and add a payment method in Billing.",
+      "2": "API keys → Create new secret key; copy it — it is shown once.",
+      "3": "Press “Add a connection”, choose OpenAI and paste the key. An OpenAI connection also understands Telegram voice messages."
+    },
+    "ollama": {
+      "1": "Install Ollama on the machine the dashboard runs on (ollama.com/download).",
+      "2": "Download a model that can call tools, for example: ollama pull qwen3.",
+      "3": "Press “Add a connection”, choose Ollama and type the name of the model; no key is needed, and nothing leaves your machine."
+    }
+  },
+  "importStatement": "Import the operations of this bank statement ({{name}}) into Finance. First list what you found — date, amount, description, category — and wait for my confirmation; record only after I say yes.",
+  "vision": {
+    "title": "Pictures (receipts)",
+    "hint": "A photo of a receipt in Telegram becomes an expense: a model that sees pictures reads it — OpenAI gpt-4o-mini, for one (DeepSeek sees none). Each receipt is a paid request."
+  },
+  "light": {
+    "title": "Light background work",
+    "hint": "Sorting bank operations into categories and reading a product page are simple jobs: a local model (Ollama) does them for free. Writing — the digest, stories, letters — stays with the active connection. If the chosen one is off, the active one steps in.",
+    "active": "The active connection"
+  },
+  "memory": {
+    "title": "What the assistant remembers",
+    "hint": "Facts you asked it to keep (\"remember that I am vegetarian\"): they go into every conversation. Say \"forget…\" or remove them here.",
+    "empty": "Nothing yet — tell the assistant \"remember that…\"",
+    "add": "A fact to remember",
+    "remember": "Remember",
+    "forget": "Forget"
+  },
+  "recall": {
+    "title": "Search by meaning",
+    "hint": "The assistant finds things in your history by meaning (\"when did my knee hurt?\"): the diary, tasks, health, life events and notes about people are turned into vectors every hour. Sections switched off for the AI or kept to their own connection are left out. A local Ollama model keeps it all on your server.",
+    "auto": "Automatically: Ollama, else OpenAI",
+    "indexed": "{{count}} items in the index",
+    "reindex": "Update now",
+    "no-connection": "No connection makes vectors: add an Ollama connection (or OpenAI)",
+    "failed": "Could not update the index — is the model available?"
+  },
+  "send": "Send",
+  "usage": {
+    "pricesHint": "Prices of a million tokens from the provider's price list: then the spend is shown in dollars, and a monthly limit can be set. When it is reached, the chat stops, and background work goes to a local model (Ollama) if there is one.",
+    "priceInput": "Prompt, 1M",
+    "priceOutput": "Answer, 1M",
+    "monthlyLimit": "Limit a month",
+    "limitNeedsPrices": "A limit is in dollars: fill in both prices.",
+    "today": "today",
+    "month": "month",
+    "of": "of {{limit}}",
+    "cached": "{{percent}}% from cache"
+  },
+  "links": {
+    "messages": "Messages to the assistant",
+    "tokens": "AI tokens"
+  },
+  "emptyTitle": "Ask about your own data",
+  "examples": {
+    "spent": "How much did I spend on cafés this month?",
+    "mood": "What goes with my good days?",
+    "coding": "How much did I code this week?",
+    "health": "When is my next doctor visit?"
+  }
+}

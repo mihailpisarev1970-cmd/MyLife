@@ -1,0 +1,159 @@
+{
+  "title": "Tasks",
+  "tabs": {
+    "todo": "TODO list",
+    "reminders": "Reminders"
+  },
+  "priority": {
+    "0": "No priority",
+    "1": "Low",
+    "2": "Medium",
+    "3": "High"
+  },
+  "horizon": {
+    "short": "Short",
+    "normal": "Normal",
+    "long": "Long-running"
+  },
+  "repeat": {
+    "label": "Repeat",
+    "never": "Does not repeat",
+    "every": "Every",
+    "needsDate": "A repeating task needs a due date.",
+    "units": {
+      "day": "Days",
+      "week": "Weeks",
+      "month": "Months",
+      "year": "Years"
+    },
+    "short": {
+      "day": "d",
+      "week": "wk",
+      "month": "mo",
+      "year": "yr"
+    }
+  },
+  "todo": {
+    "views": {
+      "today": "Today",
+      "upcoming": "Upcoming",
+      "all": "All",
+      "done": "Done"
+    },
+    "newTitle": "New task",
+    "editTitle": "Task",
+    "quickAdd": "A new task — type and press Enter",
+    "title": "What to do",
+    "notes": "Notes",
+    "dueDate": "Due date",
+    "priority": "Priority",
+    "horizon": "Horizon",
+    "list": "List",
+    "allLists": "All lists",
+    "allHorizons": "Any horizon",
+    "inbox": "Inbox",
+    "newList": "New list — Enter",
+    "deleteList": "Delete the list",
+    "project": "Project",
+    "tags": "Tags",
+    "tagsHint": "home urgent",
+    "checklist": "Checklist",
+    "checklistAdd": "A step — Enter",
+    "remind": "Remind me about it",
+    "confirmDelete": "Delete “{{title}}”? Its reminders go with it.",
+    "confirmDeleteList": "Delete the list “{{name}}”? Its tasks go back to the inbox.",
+    "empty": {
+      "today": "Nothing for today. 🎉",
+      "upcoming": "No tasks with a later date.",
+      "all": "No tasks yet — type the first one above.",
+      "done": "Nothing done in the last month."
+    },
+    "focusTime": "Focus time on this task",
+    "windowTime": "Time in windows named after this task (three months)"
+  },
+  "reminders": {
+    "dialog": {
+      "new": "New reminder",
+      "snooze": "Remind me later",
+      "edit": "Reminder"
+    },
+    "text": "What to remind about",
+    "when": "When (your local time)",
+    "groups": {
+      "fired": "Waiting for an answer",
+      "scheduled": "Scheduled",
+      "done": "Done lately"
+    },
+    "done": "Done",
+    "snooze": "Later",
+    "aboutTask": "about a task",
+    "confirmDelete": "Delete the reminder “{{text}}”?",
+    "confirmDeleteSeries": "Delete the repeating reminder “{{text}}” — the whole series?",
+    "empty": "No reminders yet. They come to Telegram and as notifications here."
+  },
+  "widget": {
+    "title": "Tasks for today",
+    "more": "and {{count}} more",
+    "empty": "Nothing for today. 🎉",
+    "open": "Open"
+  },
+  "commands": {
+    "add": "Add a task",
+    "remindInHour": "Remind in an hour"
+  },
+  "life": {
+    "done": "Done {{count}}: {{titles}}",
+    "doneTotal": "Tasks done"
+  },
+  "automations": {
+    "overdue": "Overdue tasks at a time",
+    "time": "Time",
+    "create": "Add a task",
+    "title": "Task",
+    "due": "Due",
+    "dues": {
+      "none": "No date",
+      "today": "Today",
+      "tomorrow": "Tomorrow"
+    },
+    "remind": "Remind me",
+    "text": "Text",
+    "inMinutes": "In minutes"
+  },
+  "links": {
+    "open": "Open tasks",
+    "done": "Tasks done",
+    "created": "Tasks that came up",
+    "openLoops": "Open loops (undated or overdue tasks)",
+    "overdue": "Overdue tasks",
+    "dueDone": "Tasks due today done, %",
+    "importantDone": "High-priority tasks done"
+  },
+  "steps": {
+    "select": "Select",
+    "selected": "Selected: {{count}}",
+    "choose": "Choose “{{title}}”",
+    "group": "Group",
+    "groupTitle": "Group the tasks ({{count}})",
+    "groupInto": "Where to put them",
+    "intoNew": "Into a new task",
+    "intoExisting": "Into an existing one",
+    "newParent": "The new task",
+    "newParentHint": "Moving house",
+    "parent": "Part of the task",
+    "noParent": "— a task of its own",
+    "add": "Add a step",
+    "newTitle": "New step",
+    "progress": "Steps done",
+    "expand": "Show the steps",
+    "collapse": "Hide the steps",
+    "deleteTitle": "Delete “{{title}}”?",
+    "deleteText": "It has steps: {{count}}. Both ways it goes to the trash and can be restored.",
+    "deleteKeep": "Only the task, keep the steps",
+    "deleteAll": "With the steps ({{count}})"
+  },
+  "window": {
+    "today": "Your productive window today: {{hours}} — a good time for hard tasks.",
+    "day": "On this weekday your productive window is usually {{hours}}."
+  }
+}

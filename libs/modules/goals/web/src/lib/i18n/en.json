@@ -1,0 +1,33 @@
+{
+  "title": "My goals",
+  "intro": "Plans for a month, a year, three years and five years. Track progress and come back to any goal — each tab keeps its own list.",
+  "tabs": {
+    "month": "Month",
+    "year": "Year",
+    "threeYears": "3 years",
+    "fiveYears": "5 years"
+  },
+  "add": "Add a goal",
+  "edit": "Edit",
+  "delete": "Delete",
+  "empty": "No goals here yet. Add the first one.",
+  "progress": "Progress: {{value}}%",
+  "due": "Due {{date}}",
+  "confirmDelete": "Delete the goal «{{title}}»?",
+  "photos": "Goal photos",
+  "drag": "Drag to reorder",
+  "dialog": {
+    "create": "New goal",
+    "edit": "Edit the goal",
+    "title": "Goal",
+    "description": "Description",
+    "horizon": "Period",
+    "progress": "Progress, %",
+    "dueDate": "Due date",
+    "photos": "Upload photos (up to 3)",
+    "save": "Save"
+  },
+  "errors": {
+    "load": "Could not load the goals."
+  }
+}

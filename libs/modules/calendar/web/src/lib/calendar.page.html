@@ -1,0 +1,94 @@
+<section class="calendar-page">
+  <header class="calendar-toolbar">
+    <div class="toolbar-left">
+      <h1>Календарь</h1>
+      <span class="period">{{ title() }}</span>
+    </div>
+    <div class="toolbar-actions">
+      <button type="button" class="secondary" (click)="today()">Сегодня</button>
+      <button type="button" class="icon-button" (click)="shiftWeek(-1)" aria-label="Предыдущая неделя">‹</button>
+      <button type="button" class="icon-button" (click)="shiftWeek(1)" aria-label="Следующая неделя">›</button>
+      <button type="button" class="primary" (click)="openNew()">+ Создать</button>
+    </div>
+  </header>
+
+  <div class="calendar-grid">
+    <div class="corner"></div>
+    @for (day of days(); track day.key) {
+      <div class="day-header" [class.today]="day.today">
+        <span class="weekday">{{ day.weekday }}</span>
+        <span class="day-number">{{ day.day }}</span>
+        <span class="month">{{ day.month }}</span>
+      </div>
+    }
+
+    @for (hour of hours; track hour) {
+      <div class="hour-label">{{ hour.toString().padStart(2, '0') }}:00</div>
+      @for (day of days(); track day.key) {
+        <div
+          class="hour-cell"
+          (dblclick)="openNew(day.key, hour)"
+          [attr.title]="'Добавить событие на ' + day.key + ' ' + hour + ':00'"
+        >
+          @for (event of eventsFor(day.key, hour); track trackEvent($index, event)) {
+            <button type="button" class="event" (click)="openEvent(event)">
+              <span class="event-title">{{ event.title }}</span>
+              <span class="event-time">{{ event.start }}–{{ event.end }}</span>
+              @if (event.comment) {
+                <span class="event-dot" title="Есть комментарий">●</span>
+              }
+            </button>
+          }
+        </div>
+      }
+    }
+  </div>
+</section>
+
+@if (editorOpen()) {
+  <div class="modal-backdrop" (click)="close()">
+    <div class="modal" (click)="$event.stopPropagation()">
+      <header>
+        <h2>{{ editingId() ? 'Событие' : 'Новое событие' }}</h2>
+        <button type="button" class="icon-button" (click)="close()">×</button>
+      </header>
+      <label>
+        Название
+        <input type="text" [ngModel]="form().title" (ngModelChange)="patch('title', $event)" />
+      </label>
+      <div class="form-row">
+        <label>
+          Дата
+          <input type="date" [ngModel]="form().day" (ngModelChange)="patch('day', $event)" />
+        </label>
+        <label>
+          Начало
+          <input type="time" [ngModel]="form().start" (ngModelChange)="patch('start', $event)" />
+        </label>
+        <label>
+          Конец
+          <input type="time" [ngModel]="form().end" (ngModelChange)="patch('end', $event)" />
+        </label>
+      </div>
+      <label>
+        Ссылка
+        <input type="url" placeholder="https://..." [ngModel]="form().link" (ngModelChange)="patch('link', $event)" />
+      </label>
+      @if (form().link) {
+        <a class="open-link" [href]="form().link || '#'" target="_blank" rel="noopener noreferrer">Открыть ссылку ↗</a>
+      }
+      <label>
+        Комментарий
+        <textarea rows="5" [ngModel]="form().comment" (ngModelChange)="patch('comment', $event)"></textarea>
+      </label>
+      <footer>
+        @if (editingId()) {
+          <button type="button" class="danger" (click)="remove()">Удалить</button>
+        }
+        <span class="spacer"></span>
+        <button type="button" class="secondary" (click)="close()">Отмена</button>
+        <button type="button" class="primary" (click)="save()">Сохранить</button>
+      </footer>
+    </div>
+  </div>
+}

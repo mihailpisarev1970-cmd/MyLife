@@ -1,0 +1,164 @@
+<header class="page-header">
+  <h1 class="page-title">{{ 'games.title' | transloco }}</h1>
+  <span class="spacer"></span>
+  <button
+    matButton
+    (click)="syncAll()"
+    [disabled]="busy() || accounts.value().length === 0"
+  >
+    <mat-icon>sync</mat-icon> {{ 'games.syncAll' | transloco }}
+  </button>
+  <button matButton="filled" (click)="add()" [disabled]="busy()">
+    <mat-icon>add</mat-icon> {{ 'games.add' | transloco }}
+  </button>
+</header>
+
+@if (busy()) {
+  <mat-progress-bar mode="indeterminate" class="progress" />
+}
+
+@if (accounts.value().length === 0 && !accounts.isLoading()) {
+  <p class="empty">{{ 'games.empty' | transloco }}</p>
+}
+
+<mat-tab-group
+  mat-stretch-tabs="false"
+  animationDuration="0ms"
+  [selectedIndex]="tabIndex()"
+  (selectedIndexChange)="tabIndex.set($event)"
+>
+  <mat-tab>
+    <ng-template mat-tab-label>
+      Steam
+      @if (steam().length) {
+        <span class="count">{{ steam().length }}</span>
+      }
+    </ng-template>
+    <div class="tab">
+      <pd-steam-dashboard
+        [accounts]="steam()"
+        [busy]="busy()"
+        (sync)="sync($event)"
+        (remove)="remove($event)"
+      />
+
+      <!-- The Steam key (one for all accounts) is in Settings → Integrations. -->
+      @if (settings.value() && !settings.value()?.steamKey) {
+        <section class="credentials">
+          <h3>{{ 'games.steam.keyTitle' | transloco }}</h3>
+          <p class="hint">{{ 'games.steam.keyHint' | transloco }}</p>
+          <a
+            matButton="filled"
+            [routerLink]="integrations.path"
+            [queryParams]="integrations.queryParams"
+          >
+            {{ 'core.settings.openIntegrations' | transloco }}
+          </a>
+        </section>
+      }
+    </div>
+  </mat-tab>
+
+  <mat-tab>
+    <ng-template mat-tab-label>
+      Dota 2
+      @if (dota().length) {
+        <span class="count">{{ dota().length }}</span>
+      }
+    </ng-template>
+    <div class="tab">
+      @if (dota().length) {
+        <pd-dota-dashboard
+          [accounts]="dota()"
+          [busy]="busy()"
+          (sync)="sync($event)"
+          (remove)="remove($event)"
+        />
+      } @else {
+        <p class="empty">{{ 'games.dota.empty' | transloco }}</p>
+      }
+    </div>
+  </mat-tab>
+
+  <mat-tab>
+    <ng-template mat-tab-label>
+      World of Warcraft
+      @if (wow().length) {
+        <span class="count">{{ wow().length }}</span>
+      }
+    </ng-template>
+    <div class="tab">
+      <pd-wow-dashboard
+        [accounts]="wow()"
+        [busy]="busy()"
+        (changed)="accounts.reload()"
+        (sync)="sync($event)"
+        (remove)="remove($event)"
+      />
+
+      <!-- The keys alone show nothing: a character is added by its region, realm and name. -->
+      @if (settings.value()?.wowCredentials && wow().length === 0) {
+        <section class="credentials">
+          <h3>{{ 'games.wow.addTitle' | transloco }}</h3>
+          <p class="hint">{{ 'games.wow.addHint' | transloco }}</p>
+          <button matButton="filled" (click)="add('wow')" [disabled]="busy()">
+            <mat-icon>add</mat-icon> {{ 'games.wow.addCharacter' | transloco }}
+          </button>
+        </section>
+      }
+
+      <!-- Battle.net keys (needed only for WoW) are in Settings → Integrations. -->
+      @if (settings.value() && !settings.value()?.wowCredentials) {
+        <section class="credentials">
+          <h3>{{ 'games.wow.credentialsTitle' | transloco }}</h3>
+          <p class="hint">{{ 'games.wow.credentialsHint' | transloco }}</p>
+          <a
+            matButton="filled"
+            [routerLink]="integrations.path"
+            [queryParams]="integrations.queryParams"
+          >
+            {{ 'core.settings.openIntegrations' | transloco }}
+          </a>
+        </section>
+      }
+    </div>
+  </mat-tab>
+  <mat-tab>
+    <ng-template mat-tab-label>
+      Xbox
+      @if (xbox().length) {
+        <span class="count">{{ xbox().length }}</span>
+      }
+    </ng-template>
+    <div class="tab">
+      <pd-xbox-dashboard
+        [accounts]="xbox()"
+        [busy]="busy()"
+        (sync)="sync($event)"
+        (remove)="remove($event)"
+      />
+
+      <!-- The OpenXBL key is in Settings → Integrations; it reads the Xbox account it was made with. -->
+      @if (settings.value() && !settings.value()?.xboxKey) {
+        <section class="credentials">
+          <h3>{{ 'games.xbox.keyTitle' | transloco }}</h3>
+          <p class="hint">{{ 'games.xbox.keyHint' | transloco }}</p>
+          <a
+            matButton="filled"
+            [routerLink]="integrations.path"
+            [queryParams]="integrations.queryParams"
+          >
+            {{ 'core.settings.openIntegrations' | transloco }}
+          </a>
+        </section>
+      } @else if (xbox().length === 0) {
+        <section class="credentials">
+          <p class="hint">{{ 'games.xbox.addHint' | transloco }}</p>
+          <button matButton="filled" (click)="add('xbox')" [disabled]="busy()">
+            <mat-icon>add</mat-icon> {{ 'games.add' | transloco }}
+          </button>
+        </section>
+      }
+    </div>
+  </mat-tab>
+</mat-tab-group>
