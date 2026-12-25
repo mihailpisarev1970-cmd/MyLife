@@ -1,6 +1,6 @@
-﻿# Personal Dashboard Enhanced — улучшенная self-hosted панель управления жизнью
+# MyLife — личный помощник для жизни
 
-**Personal Dashboard Enhanced** — это улучшенная версия открытого проекта
+**MyLife** — это улучшенная версия открытого проекта
 [Personal Dashboard](https://github.com/romanrostislavovich/personal-dashboard):
 самохостинговая панель управления личными данными, финансами, привычками, целями,
 здоровьем, задачами и телеметрией. Приложение разворачивается на собственном
